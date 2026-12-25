@@ -1,51 +1,47 @@
-# 🔥 Tiệm Nướng Nhà Ngân
+# Tiệm Nướng Nhà Ngân
 
-![Status](https://img.shields.io/badge/Status-Active-success)
-![Platform](https://img.shields.io/badge/Platform-Mobile%20%2F%20Web-blue)
-![Tech](https://img.shields.io/badge/Tech-HTML5%20%7C%20CSS3%20%7C%20JS-orange)
-![Year](https://img.shields.io/badge/Year-2026-informational)
+Website thực đơn và đặt món cho **Tiệm Nướng Nhà Ngân**.
 
-Trang web giới thiệu thực đơn, đặt món và quản lý nhanh cho **Tiệm Nướng Nhà Ngân** — quán đồ nướng đậm đà chuẩn vị tại Mỏ Cày, Vĩnh Long. Dự án được thiết kế tối ưu riêng cho trải nghiệm di động và các ứng dụng lập trình trên mobile như **Acode** hoặc **TrebEdit**.
+> Xiên que thơm phức - Đồ nướng đậm đà - Chuẩn vị Mỏ Cày, Vĩnh Long
 
----
+## Triển khai GitHub Pages (2026)
 
-## ✨ Tính năng nổi bật
+1. Tạo một repository GitHub.
+2. Đưa file website chính vào thư mục gốc repository và đặt tên là `index.html`.
+3. Đưa file workflow này vào đúng đường dẫn:
+   `.github/workflows/deploy.yml`
+4. Mở **Settings → Pages** và chọn **GitHub Actions** làm Build and deployment source.
+5. Push các thay đổi lên nhánh `main`. Workflow sẽ tự động triển khai website lên GitHub Pages.
+6. Xem trạng thái tại tab **Actions** của repository.
 
-* **Quản lý món ăn qua LocalStorage:** Cho phép thêm món mới trực tiếp từ giao diện quản lý và lưu trữ an toàn ngay trên trình duyệt mà không cần Backend/Database phức tạp. Có thể xóa các món đã thêm khi không cần thiết.
-* **Đồng hồ & Lịch trực tiếp:** Tiện ích hiển thị ngày tháng năm và đồng hồ chạy thời gian thực (cập nhật từng giây).
-* **Trạng thái quán tự động:** Tự động kiểm tra khung giờ hoạt động (Từ **15:00 đến 23:00** hàng ngày) để thông báo *Đang mở cửa* hoặc *Đã đóng cửa* theo thời gian thực.
-* **Bộ lọc thực đơn mượt mà:** Lọc nhanh các món ăn theo danh mục (*Tất cả, Xiên que, Món nướng, Đồ uống*) ngay lập tức.
-* **Tương tác khách hàng nhanh chóng:** Tích hợp sẵn nút gọi điện trực tiếp, nhắn tin Zalo đặt món và mở bản đồ Google Maps chỉ với một chạm.
+## Cấu trúc repository đề xuất
 
----
+```text
+.
+├── index.html
+├── README.md
+└── .github/
+    └── workflows/
+        └── deploy.yml
+```
 
-## 🛠️ Công nghệ sử dụng
+## Cấu hình website
 
-* **HTML5 / CSS3:** Giao diện Dark Mode hiện đại, sử dụng CSS Grid/Flexbox hoàn toàn tương thích Responsive trên mọi thiết bị.
-* **JavaScript (ES6+):** Xử lý logic thời gian, bộ lọc danh mục và quản lý trạng thái qua `localStorage`.
-* **Font & Icons:** 
-  * Google Fonts: *Be Vietnam Pro*
-  * Icons: *FontAwesome 6.4.0*
+- Website là HTML/CSS/JavaScript tĩnh.
+- Dữ liệu hiện được lưu trong `LocalStorage` của trình duyệt.
+- Dữ liệu LocalStorage không tự đồng bộ giữa các thiết bị hoặc trình duyệt khác nhau.
+- Các ảnh minh họa từ Unsplash cần kết nối Internet.
+- Nếu cập nhật website, giữ nguyên cấu trúc dữ liệu và kiểm tra kỹ trước khi thay thế file `index.html`.
 
----
+## Lưu ý bảo mật
 
-## 🚀 Hướng dẫn sử dụng & Chạy ứng dụng
+Không lưu mật khẩu quản trị, khóa bí mật, thông tin ngân hàng hoặc thông tin riêng tư trong repository công khai. Mật khẩu được viết trực tiếp trong mã HTML/JavaScript phía trình duyệt không phải cơ chế bảo mật an toàn cho website công khai.
 
-1. **Tải mã nguồn:** Sao chép toàn bộ mã nguồn HTML ở trên và lưu thành một file tên là `index.html`.
-2. **Chạy trên điện thoại (Acode / TrebEdit):**
-   * Mở ứng dụng **Acode** hoặc **TrebEdit**.
-   * Mở file `index.html` vừa tạo.
-   * Chọn **Preview** để xem trang web chạy trực tiếp trên trình duyệt của thiết bị.
-3. **Chạy trên máy tính:** Mở trực tiếp file `index.html` bằng bất kỳ trình duyệt web hiện đại nào (Chrome, Edge, Safari, Firefox).
+## Thông tin cửa hàng
 
----
+- **Tên:** Tiệm Nướng Nhà Ngân
+- **Địa chỉ:** 137 QL57, Mỏ Cày, Vĩnh Long
+- **Điện thoại/Zalo:** 0346100087
+- **Giờ hoạt động:** 15:00–23:00 hằng ngày
 
-## 📍 Thông tin liên hệ quán
-
-* **Địa chỉ:** 137 QL57, Mỏ Cày, Vĩnh Long
-* **Giờ mở cửa:** 15:00 - 23:00 (Hàng ngày)
-* **Số điện thoại / Zalo:** 0346100087
-
----
-
-© 2026 Tiệm Nướng Nhà Ngân. All rights reserved.
+© 2026 Tiệm Nướng Nhà Ngân. Bản quyền thuộc về Hoàng Ngân.

@@ -1,309 +1,492 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tiệm Nướng Nhà Ngân</title>
-    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        :root {
-            --primary: #ff4757;
-            --secondary: #ff6b81;
-            --bg: #121212;
-            --card: #1e1e1e;
-            --text: #ffffff;
-            --text-muted: #b3b3b3;
-            --accent: #ffa502;
-        }
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111327"><meta name="application-name" content="Nhà Ngân V10 Galaxy Infinity · 60 món mẫu"><meta name="description" content="Tiệm Nướng Nhà Ngân - Xiên que thơm phức, đồ nướng đậm đà tại Mỏ Cày, Vĩnh Long.">
+<title>Tiệm Nướng Nhà Ngân | V10 Galaxy Infinity</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{--bg:#100f0d;--panel:#1a1916;--panel2:#22201c;--line:#353128;--text:#f8f4eb;--muted:#aaa397;--orange:#ff8a24;--gold:#ffc45c;--red:#f15b42;--green:#58c78b;--radius:20px;--shadow:0 18px 55px #0008}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#4a2914 0,transparent 34%),var(--bg);color:var(--text);font-family:'Be Vietnam Pro',sans-serif;line-height:1.6}button,input,select,textarea{font:inherit}button,a{ -webkit-tap-highlight-color:transparent}button{cursor:pointer}.wrap{width:min(1160px,calc(100% - 34px));margin:auto}.topbar{position:sticky;top:0;z-index:20;background:#100f0ded;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:12px;color:var(--text);text-decoration:none;font-weight:900;font-size:18px}.brand-mark{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,var(--orange),#e94b24);color:#21140b;font-size:22px;box-shadow:0 8px 25px #ff8a2438}.nav-actions{display:flex;align-items:center;gap:10px}.status{font-size:12px;color:var(--green);background:#58c78b16;border:1px solid #58c78b40;border-radius:99px;padding:7px 12px}.clock{font-size:12px;color:var(--muted)}.btn{border:0;border-radius:12px;padding:11px 16px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.2s;text-decoration:none}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn-primary{background:linear-gradient(135deg,var(--orange),#ffb34f);color:#241407;box-shadow:0 8px 22px #ff8a2428}.btn-ghost{background:#ffffff0c;border:1px solid var(--line);color:var(--text)}.btn-danger{background:#f15b421b;color:#ff8a76;border:1px solid #f15b4244}.btn-small{padding:8px 11px;font-size:12px}.hero{padding:68px 0 58px;position:relative;overflow:hidden;background:linear-gradient(90deg,#100f0df2 0%,#100f0dce 50%,#100f0d55 100%),url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1800&q=85') center/cover}.hero-inner{max-width:720px}.eyebrow{color:var(--gold);font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(36px,6vw,66px);line-height:1.12;margin:12px 0 16px;font-weight:900;letter-spacing:-2px}.hero h1 span{color:var(--orange)}.hero p{color:#d2c9ba;max-width:560px;margin:0 0 25px}.hero-pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:25px}.pill{border:1px solid #ffffff25;background:#ffffff0d;padding:8px 12px;border-radius:99px;font-size:12px;color:#eee}.section{padding:38px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:20px}.kicker{color:var(--orange);font-size:11px;font-weight:900;letter-spacing:1.8px}.section h2{font-size:clamp(24px,4vw,34px);margin:4px 0 0;line-height:1.25}.muted{color:var(--muted)}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}.search{flex:1;min-width:190px;position:relative}.search i{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted)}.field{width:100%;background:#11100e;border:1px solid var(--line);color:var(--text);padding:12px 13px;border-radius:12px;outline:none}.search .field{padding-left:40px}.field:focus{border-color:var(--orange);box-shadow:0 0 0 3px #ff8a2418}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:10px 14px;border-radius:99px;font-size:12px;font-weight:800}.filter.active,.filter:hover{background:var(--orange);border-color:var(--orange);color:#241407}.menu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.dish{background:linear-gradient(150deg,#211f1a,#171613);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.25s;position:relative}.dish:hover{transform:translateY(-5px);border-color:#a65c28;box-shadow:var(--shadow)}.dish-img{height:190px;width:100%;object-fit:cover;display:block;background:#2a251e}.dish-content{padding:15px}.dish-top{display:flex;justify-content:space-between;gap:8px;align-items:start}.dish h3{font-size:16px;margin:0 0 5px}.dish-desc{font-size:12px;color:var(--muted);min-height:39px;margin:0 0 13px}.price{font-weight:900;color:var(--gold);font-size:16px}.stock{font-size:10px;font-weight:900;border-radius:99px;padding:5px 8px;background:#58c78b1b;color:var(--green);white-space:nowrap}.stock.out{background:#f15b421b;color:#ff8a76}.dish-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px}.stars{color:var(--gold);font-size:11px}.empty{grid-column:1/-1;text-align:center;padding:45px 15px;color:var(--muted);border:1px dashed var(--line);border-radius:18px}.feature-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:10px 0 20px}.feature{padding:17px;background:var(--panel);border:1px solid var(--line);border-radius:16px;display:flex;gap:12px;align-items:center}.feature i{color:var(--orange);font-size:20px}.feature b{display:block;font-size:13px}.feature small{color:var(--muted);font-size:11px}.panel{background:linear-gradient(145deg,#201e19,#171613);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin:20px 0}.panel h2,.panel h3{margin-top:0}.cart-layout{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.cart-list{display:grid;gap:10px}.cart-row{display:flex;gap:12px;align-items:center;background:#11100e;border:1px solid var(--line);padding:10px;border-radius:14px}.cart-row img{width:66px;height:62px;object-fit:cover;border-radius:10px}.cart-row-info{flex:1;min-width:0}.cart-row-info b{display:block;font-size:13px}.cart-row-info small{color:var(--gold)}.qty{display:flex;align-items:center;gap:8px}.qty button{width:28px;height:28px;border-radius:8px;border:1px solid var(--line);background:var(--panel2);color:var(--text)}.summary{background:#11100e;border:1px solid var(--line);border-radius:16px;padding:17px}.sum-line{display:flex;justify-content:space-between;gap:12px;margin:8px 0;color:var(--muted);font-size:13px}.sum-line.total{font-size:19px;font-weight:900;color:var(--gold);border-top:1px solid var(--line);padding-top:13px;margin-top:14px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.form-group{display:grid;gap:6px}.form-group label{font-size:12px;color:var(--muted);font-weight:700}.form-group.full{grid-column:1/-1}.coupon-row{display:flex;gap:8px}.coupon-row input{min-width:0}.notice{font-size:11px;color:var(--muted);margin-top:8px}.admin-gate{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}.admin-tabs{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0}.admin-tab{background:#11100e;border:1px solid var(--line);color:var(--muted);padding:9px 12px;border-radius:10px;font-size:12px;font-weight:800}.admin-tab.active{background:var(--orange);color:#211407;border-color:var(--orange)}.admin-content{display:none}.admin-content.active{display:block}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.stat{background:#11100e;border:1px solid var(--line);padding:16px;border-radius:14px}.stat small{color:var(--muted);font-size:11px}.stat strong{display:block;font-size:22px;color:var(--gold);margin-top:5px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:600px;font-size:12px}th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:700}td{color:#eee}.order-status{padding:5px 8px;border-radius:99px;background:#ffc45c1a;color:var(--gold);font-size:10px;font-weight:800}.order-status.done{background:#58c78b1b;color:var(--green)}.order-status.cancel{background:#f15b421b;color:#ff8a76}.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.review{background:#11100e;border:1px solid var(--line);border-radius:14px;padding:15px}.review p{font-size:12px;color:#d3ccbf}.review strong{font-size:13px}.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.info-card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}.info-card i{color:var(--orange);font-size:20px}.info-card h3{font-size:14px;margin:9px 0 3px}.info-card p{font-size:12px;color:var(--muted);margin:0}.footer{border-top:1px solid var(--line);padding:25px 0;text-align:center;color:var(--muted);font-size:11px}.toast{position:fixed;right:18px;bottom:18px;z-index:80;background:#26231d;border:1px solid #57452e;color:var(--text);padding:13px 17px;border-radius:13px;box-shadow:var(--shadow);opacity:0;transform:translateY(15px);pointer-events:none;transition:.25s;max-width:min(360px,calc(100% - 36px));font-size:13px}.toast.show{opacity:1;transform:translateY(0)}.modal{position:fixed;inset:0;z-index:60;background:#000b;display:none;align-items:center;justify-content:center;padding:18px}.modal.open{display:flex}.modal-box{width:min(520px,100%);max-height:90vh;overflow:auto;background:#1d1b17;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow)}.modal-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.modal-head h3{margin:0}.close{background:none;border:0;color:var(--muted);font-size:22px}.rating-pick{display:flex;gap:8px;font-size:25px;color:#665b46}.rating-pick button{border:0;background:none;color:inherit;padding:0}.rating-pick button.selected{color:var(--gold)}.mobile-cart{display:none}
+@media(max-width:850px){.menu-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,1fr)}.review-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.wrap{width:min(100% - 24px,1160px)}.nav{min-height:65px}.brand{font-size:14px}.brand-mark{width:38px;height:38px}.clock{display:none}.hero{padding:52px 0}.hero h1{letter-spacing:-1px}.section{padding:28px 0}.section-head{align-items:start;flex-direction:column}.menu-grid{gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}.dish-img{height:130px}.dish-content{padding:11px}.dish h3{font-size:13px}.dish-desc{font-size:10px;min-height:48px}.price{font-size:13px}.dish-bottom{align-items:flex-start;flex-direction:column}.dish-bottom .btn{width:100%;padding:8px}.feature-strip{grid-template-columns:1fr}.cart-layout{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.form-group.full{grid-column:auto}.info-grid{grid-template-columns:1fr}.review-grid{grid-template-columns:1fr}.panel{padding:16px}.mobile-cart{display:flex;position:fixed;bottom:12px;left:12px;right:12px;z-index:30;box-shadow:0 10px 35px #000b}.footer{padding-bottom:85px}.status{font-size:10px;padding:6px 9px}}
 
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Be Vietnam Pro', sans-serif; }
-        body { background-color: var(--bg); color: var(--text); line-height: 1.6; }
+/* MAX additions */
+.max-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.max-card{background:#11100e;border:1px solid var(--line);border-radius:15px;padding:16px}.max-card h3{font-size:15px;margin:0 0 12px}.inline-form{display:flex;gap:8px;flex-wrap:wrap}.inline-form>*{flex:1;min-width:130px}.mini{font-size:11px;color:var(--muted)}.qr-preview{max-width:260px;width:100%;border-radius:14px;border:1px solid var(--line);background:white;padding:8px}.role-chip{display:inline-block;padding:4px 8px;border-radius:99px;background:#ff8a241a;color:var(--gold);font-size:10px;font-weight:800}.admin-tabs{overflow-x:auto;flex-wrap:nowrap;padding-bottom:5px}.admin-tab{white-space:nowrap}.wide-btn{width:100%}
+@media(max-width:800px){.menu-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,1fr)}.review-grid,.info-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.wrap{width:min(100% - 22px,1160px)}.nav{min-height:64px}.brand{font-size:14px}.clock{display:none}.hero{padding:48px 0}.menu-grid,.cart-layout,.form-grid,.max-grid,.feature-strip,.review-grid,.info-grid{grid-template-columns:1fr}.dish-img{height:175px}.panel{padding:15px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat strong{font-size:18px}.section{padding:28px 0}.admin-tabs{margin:14px 0}.admin-tab{padding:9px 10px}}
+@media print{body *{visibility:hidden!important}#print-area,#print-area *{visibility:visible!important}#print-area{position:absolute;left:0;top:0;width:100%;background:white;color:black;padding:20px}}
+/* ===== NHÀ NGÂN VISUAL REFRESH: sắc nét, tương phản tốt, dễ đọc ===== */
+:root{--bg:#0b0c0e;--panel:#15171a;--panel2:#1d2024;--line:#34383e;--text:#fffaf2;--muted:#c0b9ad;--orange:#ff922e;--gold:#ffd16a;--shadow:0 20px 60px rgba(0,0,0,.42)}
+html{scroll-padding-top:88px}
+body{background:radial-gradient(ellipse at 12% 8%,rgba(255,137,38,.13),transparent 30%),radial-gradient(ellipse at 92% 32%,rgba(255,196,92,.075),transparent 28%),linear-gradient(135deg,#0b0c0e 0%,#111316 48%,#0b0c0e 100%);background-attachment:fixed;color:var(--text);text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.16;background-image:radial-gradient(rgba(255,255,255,.22) .55px,transparent .7px);background-size:7px 7px;mask-image:linear-gradient(to bottom,black,transparent 78%)}
+.topbar{background:rgba(10,11,13,.88);border-bottom:1px solid rgba(255,190,100,.18);box-shadow:0 8px 30px rgba(0,0,0,.22)}
+.brand{letter-spacing:-.35px}.brand-mark{border:1px solid rgba(255,255,255,.28);background:linear-gradient(145deg,#ffd16a 0%,#ff922e 48%,#e64d25 100%);box-shadow:0 0 0 5px rgba(255,146,46,.09),0 10px 28px rgba(255,115,31,.25)}
+.hero{min-height:430px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(7,8,10,.96) 0%,rgba(9,10,12,.83) 42%,rgba(9,10,12,.28) 100%),linear-gradient(0deg,rgba(8,9,11,.7),transparent 55%),url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=2000&q=90') center 52%/cover;border-bottom:1px solid rgba(255,174,79,.22)}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:3px;background:linear-gradient(90deg,transparent,var(--orange),var(--gold),transparent);opacity:.85}
+.hero-inner{position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border:1px solid rgba(255,196,92,.34);border-radius:99px;background:rgba(15,14,12,.56);backdrop-filter:blur(8px)}
+.hero h1{text-shadow:0 5px 28px rgba(0,0,0,.65);letter-spacing:-1.8px}.hero h1 span{background:linear-gradient(90deg,#ff922e,#ffd16a);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{font-size:clamp(14px,1.6vw,17px);color:#f0e9df;text-shadow:0 2px 12px #000}.pill{background:rgba(13,14,16,.72);border-color:rgba(255,255,255,.2);backdrop-filter:blur(8px)}
+.section{position:relative}.section:nth-of-type(even){background:linear-gradient(90deg,rgba(255,255,255,.012),rgba(255,146,46,.025),rgba(255,255,255,.012))}.section-head{padding-bottom:13px;border-bottom:1px solid rgba(255,196,92,.15)}.kicker{letter-spacing:2.2px}.section h2{letter-spacing:-.7px;text-shadow:0 3px 18px rgba(0,0,0,.3)}
+.dish,.panel,.feature,.info-card,.review,.stat,.summary,.modal-box{box-shadow:0 12px 34px rgba(0,0,0,.19)}.dish{background:linear-gradient(155deg,rgba(35,37,40,.98),rgba(18,20,23,.98));border-color:rgba(255,255,255,.105)}.dish:hover{border-color:rgba(255,166,72,.7);box-shadow:0 18px 45px rgba(0,0,0,.42),0 0 0 1px rgba(255,146,46,.12)}.dish-img{filter:saturate(1.08) contrast(1.04);transition:transform .45s ease,filter .3s ease}.dish:hover .dish-img{transform:scale(1.035);filter:saturate(1.18) contrast(1.08)}.dish-content{position:relative;background:linear-gradient(180deg,rgba(25,27,30,.96),#15171a)}.price{color:#ffd477;text-shadow:0 0 18px rgba(255,196,92,.12)}
+.feature,.info-card,.review,.stat{background:linear-gradient(145deg,rgba(31,34,38,.96),rgba(19,21,24,.98));border-color:rgba(255,255,255,.09)}.feature{transition:transform .2s,border-color .2s}.feature:hover,.info-card:hover{transform:translateY(-3px);border-color:rgba(255,146,46,.4)}.panel{background:linear-gradient(145deg,rgba(31,33,36,.98),rgba(17,19,22,.98));border-color:rgba(255,255,255,.1)}
+.field{background:#101215;border-color:#3a3e44;color:#fff}.field::placeholder{color:#938d83}.field:focus{border-color:#ffad50;box-shadow:0 0 0 3px rgba(255,146,46,.17)}.btn-primary{background:linear-gradient(120deg,#ff922e,#ffc45c);box-shadow:0 9px 26px rgba(255,137,36,.22)}.btn-primary:focus-visible,.btn-ghost:focus-visible,button:focus-visible,a:focus-visible,.field:focus-visible{outline:2px solid #ffd16a;outline-offset:3px}.filter{background:#191c20;border-color:#3b3f45;color:#ddd5c8}.filter.active,.filter:hover{background:linear-gradient(120deg,#ff922e,#ffc45c);color:#211407}.admin-tab{background:#111418;border-color:#383d44;color:#d0c9be}.admin-tab.active{background:linear-gradient(120deg,#ff922e,#ffc45c);color:#211407}
+.table-wrap{border:1px solid rgba(255,255,255,.08);border-radius:13px}th{background:#202328;color:#f0c982;position:sticky;top:0}td{color:#f4eee5}tr:hover td{background:rgba(255,255,255,.025)}.modal{backdrop-filter:blur(8px)}.modal-box{background:linear-gradient(145deg,#22252a,#141619);border-color:rgba(255,190,100,.2)}.toast{background:#202328;border-color:rgba(255,190,100,.35)}.footer{background:rgba(0,0,0,.15);border-color:rgba(255,196,92,.15)}img{max-width:100%}.dish-img,.cart-row img{background:linear-gradient(135deg,#282b30,#17191c)}
+@media(min-width:900px){.hero{min-height:490px}.hero-inner{padding:18px 0}.menu-grid{gap:21px}.dish-img{height:215px}}
+@media(max-width:620px){.hero{min-height:390px;padding:54px 0 48px;background:linear-gradient(90deg,rgba(7,8,10,.94),rgba(7,8,10,.72)),linear-gradient(0deg,rgba(8,9,11,.52),transparent),url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85') center/cover}.hero h1{font-size:clamp(34px,10vw,48px);line-height:1.13}.section-head{border-bottom:1px solid rgba(255,196,92,.15)}.dish{border-radius:15px}.dish-img{filter:saturate(1.06) contrast(1.03)}.panel{box-shadow:0 9px 25px rgba(0,0,0,.22)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
-        header { background: #000; padding: 15px 20px; border-bottom: 2px solid var(--primary); position: sticky; top: 0; z-index: 1000; }
-        .header-container { display: flex; justify-content: space-between; align-items: center; max-width: 1100px; margin: 0 auto; flex-wrap: wrap; gap: 10px; }
-        .logo { font-size: 20px; font-weight: 800; color: var(--primary); display: flex; align-items: center; gap: 8px; }
-        
-        .header-right { display: flex; align-items: center; gap: 15px; flex-wrap: wrap; }
-        .status-badge { font-size: 12px; font-weight: 600; background: rgba(255,255,255,0.1); padding: 4px 10px; border-radius: 15px; }
-        .datetime-widget { background: rgba(255, 255, 255, 0.1); padding: 4px 10px; border-radius: 15px; font-size: 12px; color: var(--accent); font-weight: 500; display: flex; gap: 8px; }
 
-        .hero { background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat; padding: 50px 20px; text-align: center; }
-        .hero h1 { color: var(--accent); font-size: 28px; margin-bottom: 8px; text-shadow: 2px 2px 4px rgba(0,0,0,0.6); }
-        .hero p { font-size: 14px; color: #dcdde1; margin-bottom: 15px; }
+/* ===== RAINBOW NEON + HD LED TYPOGRAPHY ===== */
+@keyframes rainbowLed{
+  0%{background-position:0% 50%;filter:hue-rotate(0deg)}
+  50%{background-position:100% 50%;filter:hue-rotate(12deg)}
+  100%{background-position:0% 50%;filter:hue-rotate(0deg)}
+}
+@keyframes ledPulse{
+  0%,100%{text-shadow:0 0 3px rgba(255,255,255,.45),0 0 9px rgba(255,146,46,.5),0 0 18px rgba(255,146,46,.25)}
+  50%{text-shadow:0 0 5px rgba(255,255,255,.75),0 0 13px rgba(255,196,92,.7),0 0 27px rgba(255,146,46,.4)}
+}
+/* Tên thương hiệu: LED bảy màu */
+.brand>span:last-child{
+  color:transparent!important;
+  background:linear-gradient(90deg,#ff4545,#ff9d35,#ffe45c,#54e58b,#43c9ff,#9b79ff,#ff69bd,#ff4545);
+  background-size:300% 300%;-webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 0 5px rgba(255,255,255,.28)) drop-shadow(0 0 12px rgba(255,110,190,.2));
+  animation:rainbowLed 7s linear infinite
+}
+.brand-mark{box-shadow:0 0 8px #ff9b35,0 0 18px rgba(255,146,46,.65),inset 0 0 10px rgba(255,255,255,.28)}
+/* Tiêu đề, tên món và điểm nhấn có ánh LED rõ nhưng vẫn dễ đọc */
+.hero h1,.section h2,.panel h2,.panel h3,.max-card h3,.info-card h3{
+  text-shadow:0 0 4px rgba(255,255,255,.25),0 0 12px rgba(255,146,46,.28),0 0 24px rgba(255,146,46,.14)
+}
+.hero h1 span{
+  background:linear-gradient(90deg,#fff0a8,#ffb13b,#fff3c4,#ff8b32,#fff0a8);
+  background-size:240% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
+  -webkit-text-fill-color:transparent;animation:rainbowLed 6s ease-in-out infinite;
+  filter:drop-shadow(0 0 7px rgba(255,169,65,.6))
+}
+.kicker,.eyebrow{ text-shadow:0 0 8px rgba(255,174,67,.48),0 0 16px rgba(255,135,40,.25) }
+.dish h3,.price,.stat strong,.sum-line.total,.stars{
+  text-shadow:0 0 5px rgba(255,205,111,.38),0 0 13px rgba(255,145,46,.2)
+}
+.btn-primary{
+  box-shadow:0 0 7px rgba(255,176,72,.45),0 0 18px rgba(255,137,36,.28),inset 0 1px 0 rgba(255,255,255,.4)
+}
+.status{ text-shadow:0 0 7px rgba(88,199,139,.55) }
+/* Chữ nội dung sắc nét, tương phản cao; chỉ thêm viền sáng nhẹ */
+body{ text-shadow:0 0 .35px rgba(255,255,255,.25) }
+label,th,.admin-tab,.filter{ text-shadow:0 0 7px rgba(255,190,100,.16) }
+.field{ text-shadow:none }
+@media(prefers-reduced-motion:reduce){
+ .brand>span:last-child,.hero h1 span{animation:none}
+ .hero h1 span{background-position:50% 50%}
+}
 
-        .container { max-width: 1100px; margin: 0 auto; padding: 25px 15px; }
-        
-        .section-title { text-align: center; font-size: 22px; margin-bottom: 20px; color: var(--text); }
-        .section-title::after { content: ''; display: block; width: 40px; height: 3px; background: var(--primary); margin: 6px auto 0; border-radius: 2px; }
 
-        .filter-container { display: flex; justify-content: center; gap: 8px; margin-bottom: 25px; flex-wrap: wrap; }
-        .filter-btn { background: var(--card); border: 1px solid #333; color: white; padding: 8px 16px; border-radius: 20px; cursor: pointer; transition: 0.3s; font-size: 13px; font-weight: 500; }
-        .filter-btn.active, .filter-btn:hover { background: var(--primary); border-color: var(--primary); }
+/* ===== v7.5 GALAXY ULTRA • Rainbow LED / 3D ===== */
+:root{--rgb-a:#ff4d8d;--rgb-b:#8b5cff;--rgb-c:#35d8ff;--rgb-d:#54f0b0;--rgb-e:#ffe36a}
+body{isolation:isolate;background:#080910;color:#fff;overflow-x:hidden}body *:not(i):not(svg):not(path){text-shadow:0 0 3px rgba(255,86,164,.10),0 0 7px rgba(74,205,255,.09)}
+#galaxy-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none;opacity:.8}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 0%,rgba(73,54,150,.22),transparent 48%),linear-gradient(180deg,rgba(4,5,12,.28),rgba(5,6,10,.76))}
+.topbar,.panel,.dish,.info-card,.feature,.review,.stat,.modal-box,.admin-area,.cart-box{
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)
+}
+.topbar{background:rgba(7,8,17,.82);border-bottom:1px solid rgba(138,105,255,.28);box-shadow:0 8px 35px #0008,0 1px 0 #ffffff0a}
+.brand{position:relative;isolation:isolate;text-shadow:0 0 7px #fff,0 0 16px #ff4d8d,0 0 28px #8b5cff}
+.brand>span:last-child{background:linear-gradient(90deg,#ff4d8d,#ffb44d,#fff06a,#55f0b0,#35d8ff,#a978ff,#ff4d8d);background-size:300% 100%;color:transparent;-webkit-background-clip:text;background-clip:text;animation:rgb-flow 5s linear infinite}
+.brand>span:last-child span{color:inherit!important}
+.brand-mark{background:linear-gradient(135deg,#ff4d8d,#8b5cff,#35d8ff,#54f0b0);background-size:300% 300%;animation:rgb-logo 4s ease infinite;box-shadow:0 0 12px #ff4d8d,0 0 25px #8b5cff,0 0 42px #35d8ff,inset 0 0 10px #fff8;border:1px solid #ffffff80}
+@keyframes rgb-flow{to{background-position:300% 50%}}
+@keyframes rgb-logo{0%,100%{background-position:0% 50%;filter:hue-rotate(0)}50%{background-position:100% 50%;filter:hue-rotate(35deg)}}
+h1,h2,h3,.section-title,.kicker,.price,.stat b,.admin-tab,.dish-top h3,.info-card h3,.feature h3{
+  text-shadow:0 0 5px rgba(255,255,255,.3),0 0 13px rgba(120,100,255,.25)
+}
+.hero h1,.section h2,.section-title{background:linear-gradient(90deg,#ff5d9c,#ffc36c,#fff17a,#65f4c1,#54dfff,#b28aff,#ff5d9c);background-size:260% auto;color:transparent;-webkit-background-clip:text;background-clip:text;animation:rgb-flow 8s linear infinite;filter:drop-shadow(0 0 10px #8b5cff66)}
+.hero{position:relative;isolation:isolate;background:linear-gradient(90deg,rgba(5,6,14,.94),rgba(5,6,14,.76)),url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1800&q=90') center/cover}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 70% 30%,#8b5cff35,transparent 48%),linear-gradient(135deg,#ff4d8d10,#35d8ff10)}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,transparent,#ff4d8d,#fff06a,#35d8ff,#8b5cff,transparent);box-shadow:0 0 18px #8b5cff}
+.hero p,.dish-desc,.info-card p,.feature p{color:#e3e0ef;text-shadow:0 1px 8px #000}
+.btn{position:relative;transform:translateZ(0);box-shadow:0 7px 0 rgba(0,0,0,.34),0 11px 24px rgba(0,0,0,.28);transition:transform .18s,box-shadow .18s,filter .18s}
+.btn:hover{transform:translateY(-3px) perspective(500px) rotateX(4deg);box-shadow:0 10px 0 rgba(0,0,0,.28),0 0 18px #8b5cff88,0 0 30px #ff4d8d33;filter:brightness(1.12)}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.35)}
+.btn-primary{background:linear-gradient(120deg,#ff4d8d,#9b68ff 52%,#35d8ff);background-size:200% 100%;color:#fff;text-shadow:0 1px 5px #27143b;box-shadow:0 6px 0 #42245f,0 0 17px #a35bff88,0 0 30px #ff4d8d33}
+.btn-ghost,.filter,.admin-tab{border-color:#8170b755;box-shadow:inset 0 0 12px #8b5cff12,0 0 12px #8b5cff12}
+.dish,.panel,.info-card,.feature,.review,.stat,.modal-box{
+  background:linear-gradient(145deg,rgba(31,27,53,.88),rgba(12,15,29,.94));
+  border:1px solid rgba(151,127,255,.26);
+  box-shadow:0 16px 38px #0007,0 0 18px #785bff12,inset 0 1px 0 #ffffff13;
+  transform-style:preserve-3d;transition:transform .25s,border-color .25s,box-shadow .25s
+}
+.dish:hover,.feature:hover,.info-card:hover,.stat:hover{transform:translateY(-5px) perspective(900px) rotateX(1deg);border-color:#ff6caeaa;box-shadow:0 22px 45px #0009,0 0 24px #8b5cff42,0 0 38px #ff4d8d18}
+.dish-img{filter:saturate(1.18) contrast(1.08);transition:transform .45s,filter .35s}
+.dish:hover .dish-img{transform:scale(1.045);filter:saturate(1.35) contrast(1.12) drop-shadow(0 0 12px #ff9b5b66)}
+.dish-content{background:linear-gradient(180deg,rgba(26,22,44,.98),rgba(12,15,29,.98))}
+.price{color:#fff0a5;text-shadow:0 0 6px #fff2a5,0 0 15px #ff9b42,0 0 25px #ff4d8d88}
+.filter.active,.admin-tab.active{background:linear-gradient(110deg,#ff4d8d,#9865ff,#35d8ff);color:white;border-color:#ffffff80;box-shadow:0 0 18px #8b5cff66}
+.field{background:#0c1020;border-color:#6d60a077;color:#fff;box-shadow:inset 0 0 12px #8b5cff10}
+.field:focus{border-color:#51dfff;box-shadow:0 0 0 3px #35d8ff25,0 0 18px #8b5cff55}
+.status{box-shadow:0 0 14px currentColor}
+.clock{display:inline-flex!important;white-space:nowrap;color:#c9f7ff!important;text-shadow:0 0 6px #35d8ff,0 0 14px #8b5cff;font-variant-numeric:tabular-nums}
+.admin-area{background:linear-gradient(145deg,rgba(19,18,40,.94),rgba(7,11,23,.96));border:1px solid #8b5cff55;border-radius:20px;box-shadow:0 24px 65px #0009,0 0 35px #8b5cff20;transform:perspective(1200px) rotateX(.4deg)}
+.stat{box-shadow:0 12px 26px #0007,0 0 18px #8b5cff18,inset 0 1px #ffffff17}
+#sound-toggle{position:fixed;right:16px;bottom:18px;z-index:35;border:1px solid #9c80ff99;border-radius:99px;padding:10px 14px;background:linear-gradient(110deg,#241536ee,#101c36ee);color:#fff;font-weight:800;box-shadow:0 0 14px #8b5cff66,0 0 25px #35d8ff22;backdrop-filter:blur(12px)}
+#sound-toggle[aria-pressed="true"]{border-color:#55f0b0;box-shadow:0 0 18px #55f0b088}
+.led-label{color:#fff;text-shadow:0 0 5px #fff,0 0 12px #ff4d8d,0 0 22px #8b5cff}
+@media(max-width:620px){
+ .clock{font-size:10px;max-width:112px;overflow:hidden;text-overflow:ellipsis}
+ .nav-actions{gap:6px}.status{font-size:10px;padding:6px 8px}
+ #sound-toggle{right:10px;bottom:12px;padding:9px 12px;font-size:12px}
+ .hero h1{filter:drop-shadow(0 0 8px #8b5cff88)}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
+}
 
-        .menu-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 15px; }
-        .card { background: var(--card); border-radius: 16px; overflow: hidden; transition: 0.3s; border: 1px solid #333; position: relative; }
-        .card img { width: 100%; height: 160px; object-fit: cover; }
-        .card-body { padding: 15px; }
-        .card-title { font-weight: 700; font-size: 16px; margin-bottom: 4px; }
-        .card-desc { font-size: 12px; color: var(--text-muted); margin-bottom: 8px; }
-        .card-footer { display: flex; justify-content: space-between; align-items: center; }
-        .card-price { color: var(--accent); font-weight: 700; font-size: 15px; }
-        .badge { background: rgba(255,71,87,0.2); color: var(--primary); padding: 2px 6px; border-radius: 4px; font-size: 10px; font-weight: 600; }
-        .delete-btn { position: absolute; top: 10px; right: 10px; background: rgba(0,0,0,0.7); color: var(--primary); border: none; width: 28px; height: 28px; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 12px; transition: 0.2s; }
-        .delete-btn:hover { background: var(--primary); color: #fff; }
 
-        .admin-section { background: var(--card); border-radius: 16px; padding: 20px; margin-bottom: 30px; border: 1px solid #333; }
-        .admin-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 15px; }
-        .form-group { display: flex; flex-direction: column; gap: 5px; }
-        .form-group label { font-size: 12px; font-weight: 600; color: var(--text-muted); }
-        .form-control { background: #121212; border: 1px solid #333; color: white; padding: 10px; border-radius: 8px; font-size: 13px; outline: none; }
-        .form-control:focus { border-color: var(--primary); }
-        .btn-submit { grid-column: 1 / -1; background: var(--primary); color: white; border: none; padding: 12px; border-radius: 8px; font-weight: 600; cursor: pointer; transition: 0.3s; font-size: 14px; }
-        .btn-submit:hover { background: var(--secondary); }
+/* V10 GALAXY INFINITY */
+:root{--v10-a:#8b5cf6;--v10-b:#22d3ee;--v10-c:#ff4fd8}
+body{background:radial-gradient(ellipse at 12% 8%,#30205c66,transparent 34%),radial-gradient(ellipse at 88% 30%,#073d5a55,transparent 34%),#080914}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(115deg,#8b5cf608,#22d3ee08,#ff4fd808);background-size:300% 300%;animation:v10aurora 18s ease infinite}
+@keyframes v10aurora{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
+.brand-mark{background:linear-gradient(135deg,#8b5cf6,#22d3ee,#ff4fd8);box-shadow:0 0 18px #8b5cf688,0 0 38px #22d3ee44;animation:v10pulse 4s ease-in-out infinite}
+@keyframes v10pulse{50%{filter:hue-rotate(90deg);box-shadow:0 0 28px #ff4fd8aa}}
+.btn-primary{background:linear-gradient(110deg,#8b5cf6,#22d3ee,#ff4fd8,#8b5cf6);background-size:260% 100%;animation:v10flow 8s linear infinite;color:#080914;box-shadow:0 0 18px #8b5cf655}
+@keyframes v10flow{to{background-position:260% 0}}
+.panel,.dish,.feature,.stat,.max-card,.info-card{border-color:#7664aa66;box-shadow:0 12px 38px #03040c88,0 0 0 1px #8b5cf610 inset}
+.dish:hover,.max-card:hover{border-color:#22d3ee;box-shadow:0 0 24px #22d3ee30,0 18px 44px #0009}
+.hero{background-image:linear-gradient(90deg,#080914f2 0%,#080914c9 52%,#08091455 100%),url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1800&q=85')}
+.v10-tag{display:inline-flex;align-items:center;gap:7px;border:1px solid #8b5cf677;border-radius:99px;padding:6px 11px;color:#d9d2ff;background:#8b5cf61c;font-size:11px;font-weight:900}
+.v10-panel{background:linear-gradient(145deg,#17162b,#0e1221);border:1px solid #5f58a766;border-radius:16px;padding:16px;margin:12px 0}
+.v10-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.v10-chat{position:fixed;right:18px;bottom:70px;z-index:50;width:min(350px,calc(100vw - 28px));background:#111327;border:1px solid #8b5cf6;border-radius:18px;box-shadow:0 0 35px #8b5cf655;overflow:hidden}
+.v10-chat[hidden]{display:none}.v10-chat-head{padding:12px 15px;background:linear-gradient(100deg,#512da8,#087e9a);font-weight:900;display:flex;justify-content:space-between}
+.v10-chat-body{padding:13px;max-height:260px;overflow:auto;font-size:12px}.v10-chat-row{display:flex;gap:7px;padding:10px}.v10-chat-row input{min-width:0}
+.v10-bubble{background:#242644;border-radius:12px;padding:9px 11px;margin:7px 0;max-width:95%}.v10-bubble.me{margin-left:auto;background:#3d2d70}
+.v10-kds-card{border:1px solid #4c4779;background:#14172a;border-radius:14px;padding:13px;margin:8px 0}
+.v10-kds-card h4{margin:0 0 5px;color:#a5eaff}.v10-kds-items{font-size:12px;color:#dedcf3}
+.v10-lock{border:1px solid #ff4fd8;background:#ff4fd814;color:#ffd7f5}
+.v10-chart{width:100%;height:250px;background:#0b1020;border:1px solid #514c80;border-radius:14px}
+@media(max-width:760px){.v10-grid{grid-template-columns:1fr}.v10-chat{right:10px;bottom:65px}.v10-chart{height:210px}}
+@media(prefers-reduced-motion:reduce){body:before,.brand-mark,.btn-primary{animation:none}}
 
-        .info-section { background: var(--card); border-radius: 16px; padding: 20px; margin-top: 35px; border: 1px solid #333; }
-        .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 15px; }
-        .info-item { display: flex; align-items: flex-start; gap: 12px; }
-        .info-item i { font-size: 20px; color: var(--primary); margin-top: 3px; }
-        .info-item h3 { font-size: 15px; margin-bottom: 2px; }
-        .info-item p { font-size: 13px; color: var(--text-muted); }
-        
-        .btn-map { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; padding: 6px 12px; background: var(--accent); color: #121212; font-size: 12px; font-weight: 600; border-radius: 6px; text-decoration: none; transition: 0.3s; }
-        .btn-map:hover { background: #ffcc00; }
-
-        .btn-group { display: flex; gap: 10px; margin-top: 25px; }
-        .btn { flex: 1; padding: 12px; border-radius: 12px; text-align: center; text-decoration: none; font-weight: 600; color: white; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 14px; }
-        .btn-zalo { background: #0084ff; }
-        .btn-phone { background: var(--primary); }
-
-        .footer { text-align: center; padding: 20px; color: var(--text-muted); font-size: 12px; margin-top: 30px; border-top: 1px solid #222; }
-    </style>
+</style>
 </head>
 <body>
+<canvas id="galaxy-canvas" aria-hidden="true"></canvas>
+<header class="topbar"><div class="wrap nav"><a class="brand" href="#top"><span class="brand-mark"><i class="fa-solid fa-fire-flame-curved"></i></span><span>TIỆM NƯỚNG <span style="color:var(--orange)">NHÀ NGÂN</span></span></a><div class="nav-actions"><span id="shop-status" class="status">● Đang kiểm tra</span><span id="clock" class="clock"></span><button class="btn btn-primary btn-small" onclick="scrollToCart()"><i class="fa-solid fa-basket-shopping"></i> Giỏ hàng <span id="cart-count">0</span></button></div></div></header>
+<button id="sound-toggle" type="button" aria-pressed="false" onclick="toggleOrderSound()" title="Bật/tắt âm thanh thông báo"><i class="fa-solid fa-volume-xmark"></i> Âm báo: Tắt</button>
+<main id="top"><section class="hero"><div class="wrap hero-inner"><div class="eyebrow">🔥 Hương vị nướng than · Mỏ Cày</div><h1>NGON TỪ BẾP LỬA,<br><span>ẤM TỪ TẤM LÒNG</span></h1><p>Xiên que thơm phức – Đồ nướng đậm đà – Tụ họp vui hết nấc. Chọn món yêu thích và đặt ngay tại Tiệm Nướng Nhà Ngân!</p><a class="btn btn-primary" href="#menu"><i class="fa-solid fa-utensils"></i> Khám phá thực đơn</a><div class="hero-pills"><span class="pill"><i class="fa-regular fa-clock"></i> 15:00 – 23:00 mỗi ngày</span><span class="pill"><i class="fa-solid fa-location-dot"></i> Mỏ Cày, Vĩnh Long</span><span class="pill"><i class="fa-solid fa-phone"></i> 0346 100 087</span></div></div></section>
+<div class="wrap"><div class="feature-strip"><div class="feature"><i class="fa-solid fa-fire-burner"></i><div><b>Nướng nóng mỗi ngày</b><small>Đậm đà, thơm ngon</small></div></div><div class="feature"><i class="fa-solid fa-basket-shopping"></i><div><b>Đặt món tiện lợi</b><small>Chọn món, gửi đơn nhanh</small></div></div><div class="feature"><i class="fa-solid fa-heart"></i><div><b>Phục vụ tận tâm</b><small>Cảm ơn bạn đã ủng hộ</small></div></div></div>
+<section class="section" id="menu"><div class="section-head"><div><div class="kicker">ĂN GÌ HÔM NAY?</div><h2>Thực đơn Nhà Ngân</h2><div class="muted" style="font-size:12px">Món ngon đang chờ bạn thưởng thức.</div></div></div><div class="toolbar"><div class="search"><i class="fa-solid fa-magnifying-glass"></i><input class="field" id="search" placeholder="Tìm món ăn..." oninput="renderMenu()"></div><div class="filters"><button class="filter active" data-cat="all" onclick="setCategory('all',this)">Tất cả</button><button class="filter" data-cat="xien-que" onclick="setCategory('xien-que',this)">Xiên que</button><button class="filter" data-cat="mon-nuong" onclick="setCategory('mon-nuong',this)">Món nướng</button><button class="filter" data-cat="do-uong" onclick="setCategory('do-uong',this)">Đồ uống</button></div></div><div class="menu-grid" id="menu-grid"></div></section>
+<section class="section" id="cart"><div class="section-head"><div><div class="kicker">CHỐT ĐƠN THÔI</div><h2>Giỏ hàng & đặt món</h2></div></div><div class="panel"><div class="cart-layout"><div><div id="cart-list" class="cart-list"><div class="empty">Giỏ hàng đang trống. Chọn món ngon ở thực đơn nhé!</div></div></div><div class="summary"><h3 style="margin:0 0 12px">Thông tin đơn hàng</h3><div class="form-grid"><div class="form-group full"><label>Họ và tên *</label><input id="customer-name" class="field" placeholder="Tên người nhận"></div><div class="form-group"><label>Số điện thoại *</label><input id="customer-phone" class="field" inputmode="tel" placeholder="Số điện thoại"></div><div class="form-group"><label>Hình thức nhận</label><select id="fulfillment" class="field"><option value="Đến lấy tại quán">Đến lấy tại quán</option><option value="Giao hàng">Giao hàng</option></select></div><div class="form-group full"><label>Địa chỉ nhận hàng (nếu giao)</label><input id="customer-address" class="field" placeholder="Số nhà, đường, khu vực..."></div><div class="form-group full"><label>Ghi chú</label><textarea id="customer-note" class="field" rows="2" placeholder="Ít cay, thêm rau..." style="resize:vertical"></textarea></div><div class="form-group full"><label>Mã giảm giá</label><div class="coupon-row"><input id="coupon-code" class="field" placeholder="Nhập mã ưu đãi"><button class="btn btn-ghost" onclick="applyCoupon()">Áp dụng</button></div><div class="notice" id="coupon-message">Mã mẫu: NGAN10 giảm 10% (tối đa 30.000đ).</div></div></div><div class="sum-line"><span>Tạm tính</span><b id="subtotal">0đ</b></div><div class="sum-line"><span>Giảm giá</span><b id="discount">0đ</b></div><div class="form-group full" style="margin-top:10px"><label>Phương thức thanh toán</label><select id="payment-method" class="field"><option value="Tiền mặt">Tiền mặt khi nhận món</option><option value="Chuyển khoản QR">Chuyển khoản ngân hàng QR</option></select><div id="customer-qr" class="notice">QR thanh toán sẽ hiển thị sau khi quán cấu hình tài khoản ngân hàng.</div></div><div class="sum-line total"><span>Tổng cộng</span><strong id="total">0đ</strong></div><button class="btn btn-primary" style="width:100%;margin-top:13px" onclick="placeOrder()"><i class="fa-solid fa-paper-plane"></i> Gửi đơn đặt món</button><div class="notice">Đơn hàng được lưu trên thiết bị này. Quán sẽ xác nhận lại qua điện thoại/Zalo.</div></div></div></div></section>
+<section class="section" id="reviews"><div class="section-head"><div><div class="kicker">KHÁCH HÀNG NÓI GÌ?</div><h2>Đánh giá món ăn</h2></div><button class="btn btn-ghost btn-small" onclick="openReview()"><i class="fa-regular fa-star"></i> Viết đánh giá</button></div><div class="review-grid" id="review-list"></div></section>
+<section class="section" id="admin"><div class="panel"><div class="admin-gate"><div><div class="kicker">KHU VỰC NỘI BỘ</div><h2 style="margin:3px 0">Quản trị Nhà Ngân</h2><div class="muted" style="font-size:12px">Quản lý thực đơn, đơn hàng và doanh thu.</div></div><div id="admin-auth"><button class="btn btn-primary" onclick="openLogin()"><i class="fa-solid fa-lock"></i> Đăng nhập quản trị</button></div><div id="admin-logged" hidden><span class="status">● Đã đăng nhập</span> <button class="btn btn-ghost btn-small" onclick="logoutAdmin()">Đăng xuất</button></div></div><div id="admin-area" hidden><div class="admin-tabs"><button class="admin-tab active" onclick="showAdminTab('dashboard',this)">Tổng quan</button><button class="admin-tab" onclick="showAdminTab('orders',this)">Đơn hàng</button><button class="admin-tab" onclick="showAdminTab('dishes',this)">Thực đơn & kho</button><button class="admin-tab" onclick="showAdminTab('coupons',this)">Mã giảm giá</button><button class="admin-tab" onclick="showAdminTab('delivery',this)">Giao hàng</button><button class="admin-tab" onclick="showAdminTab('stock',this)">Kho nguyên liệu</button><button class="admin-tab" onclick="showAdminTab('loyalty',this)">Thành viên</button><button class="admin-tab" onclick="showAdminTab('finance',this)">Tài chính</button><button class="admin-tab" onclick="showAdminTab('staff',this)">Nhân viên</button><button class="admin-tab" onclick="showAdminTab('payment',this)">Thanh toán QR</button><button class="admin-tab" onclick="showAdminTab('logs',this)">Nhật ký</button>
+<button class="admin-tab" onclick="showAdminTab('kds',this)">🍳 Bếp KDS</button>
+<button class="admin-tab" onclick="showAdminTab('analytics',this)">📊 Galaxy Analytics</button>
+<button class="admin-tab" onclick="showAdminTab('vipplus',this)">👑 VIP nâng cao</button>
+<button class="admin-tab v10-lock" onclick="v10LockAdmin()">🔒 Khóa quản trị</button></div>
+<div id="tab-kds" class="admin-content">
+ <div class="section-head"><div><h3>🍳 Màn hình bếp KDS</h3><p class="mini">Đơn mới và đơn đang chuẩn bị được đồng bộ giữa các tab cùng trình duyệt.</p></div><button class="btn btn-ghost btn-small" onclick="v10RenderKDS()">↻ Làm mới</button></div>
+ <div class="v10-grid"><div class="v10-panel"><h3>🔔 Đơn cần làm</h3><div id="v10-kds-pending"></div></div><div class="v10-panel"><h3>🔥 Đang chế biến</h3><div id="v10-kds-cooking"></div></div></div>
+</div>
+<div id="tab-analytics" class="admin-content">
+ <h3>📊 Biểu đồ doanh thu nâng cao</h3>
+ <div class="stats"><div class="stat"><small>Doanh thu hôm nay</small><strong id="v10-today-revenue">0đ</strong></div><div class="stat"><small>Giá trị đơn trung bình</small><strong id="v10-aov">0đ</strong></div><div class="stat"><small>Tỷ lệ hoàn tất</small><strong id="v10-completion">0%</strong></div><div class="stat"><small>Món bán chạy</small><strong id="v10-top-dish" style="font-size:14px">—</strong></div></div>
+ <div class="v10-panel"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><b>Doanh thu 7 ngày gần nhất</b><span class="v10-tag">GALAXY DATA</span></div><canvas id="v10-revenue-chart" class="v10-chart" width="900" height="250"></canvas></div>
+ <div class="v10-panel"><h3>🧠 Phân tích kinh doanh AI</h3><div id="v10-ai-insights" class="mini">Đang phân tích dữ liệu đơn hàng...</div><p class="notice">Phân tích tự động theo dữ liệu LocalStorage hiện có; không gửi dữ liệu ra máy chủ.</p></div>
+</div>
+<div id="tab-vipplus" class="admin-content">
+ <h3>👑 Quản lý khách VIP nâng cao</h3>
+ <div class="stats"><div class="stat"><small>Khách VIP</small><strong id="v10-vip-count">0</strong></div><div class="stat"><small>Tổng chi tiêu đã ghi nhận</small><strong id="v10-vip-spend">0đ</strong></div><div class="stat"><small>Điểm thành viên</small><strong id="v10-vip-points">0</strong></div><div class="stat"><small>Khách cần chăm sóc</small><strong id="v10-vip-care">0</strong></div></div>
+ <form id="v10-vip-form" class="v10-panel form-grid"><div class="form-group"><label>Số điện thoại khách</label><input id="v10-vip-phone" class="field" required placeholder="Số điện thoại đã đặt đơn"></div><div class="form-group"><label>Ghi chú chăm sóc</label><input id="v10-vip-note" class="field" placeholder="Ví dụ: thích ít cay"></div><button class="btn btn-primary" type="submit">Lưu hồ sơ VIP</button></form>
+ <div class="table-wrap"><table><thead><tr><th>Khách hàng</th><th>Điện thoại</th><th>Đơn</th><th>Điểm</th><th>Chi tiêu</th><th>Hạng</th><th>Ghi chú</th></tr></thead><tbody id="v10-vip-body"></tbody></table></div>
+</div>
+<div id="tab-dashboard" class="admin-content active"><div class="stats"><div class="stat"><small>Doanh thu hoàn tất</small><strong id="stat-revenue">0đ</strong></div><div class="stat"><small>Tổng đơn hàng</small><strong id="stat-orders">0</strong></div><div class="stat"><small>Đơn chờ xử lý</small><strong id="stat-pending">0</strong></div><div class="stat"><small>Món đang bán</small><strong id="stat-dishes">0</strong></div></div><p class="notice">Doanh thu được tính từ đơn có trạng thái “Hoàn tất”. Số liệu lưu cục bộ trên trình duyệt.</p></div><div id="tab-orders" class="admin-content"><div class="table-wrap"><table><thead><tr><th>Mã đơn</th><th>Khách hàng</th><th>Chi tiết</th><th>Tổng tiền</th><th>Trạng thái</th><th>Cập nhật</th></tr></thead><tbody id="orders-body"></tbody></table></div></div><div id="tab-dishes" class="admin-content"><h3>Thêm món mới</h3><form id="dish-form" class="form-grid"><div class="form-group"><label>Tên món</label><input id="new-name" class="field" required></div><div class="form-group"><label>Danh mục</label><select id="new-category" class="field"><option value="xien-que">Xiên que</option><option value="mon-nuong">Món nướng</option><option value="do-uong">Đồ uống</option></select></div><div class="form-group"><label>Giá bán (VNĐ)</label><input id="new-price" class="field" type="number" min="1000" step="1000" required></div><div class="form-group"><label>Giá vốn / món (VNĐ, tùy chọn)</label><input id="new-cost" class="field" type="number" min="0" step="500" value="0"></div><div class="form-group"><label>Link ảnh (URL)</label><input id="new-img" class="field" type="url" placeholder="https://..."></div><div class="form-group full"><label>Mô tả</label><input id="new-desc" class="field" required></div><button class="btn btn-primary form-group full" type="submit">＋ Thêm món</button></form><h3 style="margin-top:25px">Danh sách món & tồn kho</h3><div class="table-wrap"><table><thead><tr><th>Món ăn</th><th>Giá</th><th>Tình trạng</th><th>Thao tác</th></tr></thead><tbody id="inventory-body"></tbody></table></div></div><div id="tab-coupons" class="admin-content"><h3>Tạo mã giảm giá</h3><form id="coupon-form" class="form-grid"><div class="form-group"><label>Mã (VD: NHANGAN20)</label><input id="new-coupon" class="field" required></div><div class="form-group"><label>Phần trăm giảm (%)</label><input id="new-percent" class="field" type="number" min="1" max="80" value="10" required></div><div class="form-group"><label>Giảm tối đa (VNĐ)</label><input id="new-cap" class="field" type="number" min="0" value="50000" required></div><button class="btn btn-primary" type="submit">Tạo mã</button></form><div class="table-wrap" style="margin-top:15px"><table><thead><tr><th>Mã</th><th>Mức giảm</th><th>Tối đa</th><th>Trạng thái</th><th></th></tr></thead><tbody id="coupon-body"></tbody></table></div></div>
+<div id="tab-delivery" class="admin-content"><h3>Điều phối giao hàng</h3><p class="mini">Theo dõi địa chỉ, phí giao hàng và trạng thái tài xế của từng đơn.</p><div class="table-wrap"><table><thead><tr><th>Đơn</th><th>Khách / địa chỉ</th><th>Phí ship</th><th>Trạng thái giao</th><th>Thao tác</th></tr></thead><tbody id="delivery-body"></tbody></table></div></div>
+<div id="tab-stock" class="admin-content"><h3>Kho nguyên liệu</h3><form id="ingredient-form" class="form-grid"><div class="form-group"><label>Tên nguyên liệu</label><input id="ingredient-name" class="field" required></div><div class="form-group"><label>Đơn vị</label><input id="ingredient-unit" class="field" placeholder="kg, gói, chai" required></div><div class="form-group"><label>Số lượng tồn</label><input id="ingredient-qty" class="field" type="number" min="0" step="0.01" required></div><div class="form-group"><label>Mức cảnh báo</label><input id="ingredient-min" class="field" type="number" min="0" step="0.01" value="2"></div><div class="form-group"><label>Giá nhập / đơn vị (VNĐ)</label><input id="ingredient-cost" class="field" type="number" min="0" value="0"></div><button class="btn btn-primary" type="submit">＋ Lưu nguyên liệu</button></form><div class="table-wrap" style="margin-top:15px"><table><thead><tr><th>Nguyên liệu</th><th>Tồn kho</th><th>Cảnh báo</th><th>Giá nhập</th><th></th></tr></thead><tbody id="ingredients-body"></tbody></table></div></div>
+<div id="tab-loyalty" class="admin-content"><h3>Khách hàng thân thiết</h3><div class="stats"><div class="stat"><small>Thành viên</small><strong id="loyalty-count">0</strong></div><div class="stat"><small>Tổng điểm đã tích</small><strong id="loyalty-points">0</strong></div></div><div class="table-wrap" style="margin-top:15px"><table><thead><tr><th>Khách hàng</th><th>Số điện thoại</th><th>Đơn hoàn tất</th><th>Điểm</th><th>Hạng</th></tr></thead><tbody id="loyalty-body"></tbody></table></div><p class="notice">Tự tích 1 điểm cho mỗi 10.000đ trên đơn hoàn tất. Dữ liệu thành viên lưu theo số điện thoại.</p></div>
+<div id="tab-finance" class="admin-content"><h3>Báo cáo tài chính & lợi nhuận</h3><div class="stats"><div class="stat"><small>Doanh thu hoàn tất</small><strong id="finance-revenue">0đ</strong></div><div class="stat"><small>Chi phí nguyên liệu ước tính</small><strong id="finance-cost">0đ</strong></div><div class="stat"><small>Lợi nhuận ước tính</small><strong id="finance-profit">0đ</strong></div><div class="stat"><small>Đơn hoàn tất</small><strong id="finance-count">0</strong></div></div><div class="max-card" style="margin-top:14px"><h3>Chi phí vận hành khác</h3><div class="inline-form"><input id="other-expense" class="field" type="number" min="0" placeholder="Chi phí VNĐ"><button class="btn btn-primary" onclick="addExpense()" type="button">Ghi chi phí</button></div><div class="mini" id="expense-total">Tổng chi phí khác: 0đ</div></div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><button class="btn btn-ghost" onclick="exportOrders()"><i class="fa-solid fa-file-excel"></i> Xuất Excel/CSV</button><button class="btn btn-ghost" onclick="exportBackup()">Sao lưu dữ liệu JSON</button></div><p class="notice">Lợi nhuận là ước tính dựa trên giá vốn nguyên liệu nhập và chi phí bạn khai báo; cần cập nhật định mức món để có số liệu chính xác.</p></div>
+<div id="tab-staff" class="admin-content"><h3>Tài khoản nhân viên & phân quyền</h3><form id="staff-form" class="form-grid"><div class="form-group"><label>Tên nhân viên</label><input id="staff-name" class="field" required></div><div class="form-group"><label>Mã đăng nhập</label><input id="staff-user" class="field" required></div><div class="form-group"><label>Mật khẩu</label><input id="staff-pass" class="field" type="password" minlength="4" required></div><div class="form-group"><label>Vai trò</label><select id="staff-role" class="field"><option value="staff">Nhân viên (đơn hàng)</option><option value="manager">Quản lý (đơn + kho)</option></select></div><button class="btn btn-primary" type="submit">Thêm nhân viên</button></form><div class="table-wrap" style="margin-top:15px"><table><thead><tr><th>Nhân viên</th><th>Tài khoản</th><th>Vai trò</th><th></th></tr></thead><tbody id="staff-body"></tbody></table></div><p class="notice">Tài khoản nhân viên chỉ là phân quyền giao diện trên trình duyệt. Không dùng thay hệ thống xác thực máy chủ cho dữ liệu kinh doanh nhạy cảm.</p></div>
+<div id="tab-payment" class="admin-content"><h3>Thanh toán QR ngân hàng</h3><div class="max-grid"><div class="max-card"><h3>Tài khoản nhận chuyển khoản QR</h3><label class="mini">Mã ngân hàng VietQR (VD: MB, VCB, TCB)</label><input id="bank-code" class="field" placeholder="Mã ngân hàng"><label class="mini">Số tài khoản</label><input id="bank-account" class="field" placeholder="Số tài khoản"><label class="mini">Tên chủ tài khoản</label><input id="bank-owner" class="field" placeholder="NGUYEN VAN A"><button class="btn btn-primary" style="margin-top:10px" onclick="saveBankConfig()" type="button">Lưu tài khoản</button><p class="notice">Hãy kiểm tra chính xác ngân hàng, số tài khoản và tên chủ tài khoản trước khi nhận thanh toán.</p><div id="bank-preview"></div></div></div></div>
+<div id="tab-logs" class="admin-content"><h3>Nhật ký hoạt động quản trị</h3><div class="table-wrap"><table><thead><tr><th>Thời gian</th><th>Tài khoản</th><th>Hoạt động</th><th>Chi tiết</th></tr></thead><tbody id="logs-body"></tbody></table></div></div>
+</div></div></div></section>
+<section class="section"><div class="section-head"><div><div class="kicker">GHÉ THĂM NHÀ NGÂN</div><h2>Thông tin quán</h2></div></div><div class="info-grid"><div class="info-card"><i class="fa-solid fa-location-dot"></i><h3>Địa chỉ</h3><p>137 QL57, Mỏ Cày, Vĩnh Long</p><a class="btn btn-ghost btn-small" style="margin-top:12px" href="https://maps.app.goo.gl/pDRNMtoNzw2yarpw6" target="_blank" rel="noopener">Mở Google Maps</a></div><div class="info-card"><i class="fa-solid fa-phone-volume"></i><h3>Điện thoại / Zalo</h3><p>0346 100 087</p><a class="btn btn-ghost btn-small" style="margin-top:12px" href="https://zalo.me/0346100087" target="_blank" rel="noopener">Nhắn Zalo</a></div><div class="info-card"><i class="fa-regular fa-clock"></i><h3>Giờ mở cửa</h3><p>15:00 – 23:00 (Hàng ngày)</p><a class="btn btn-ghost btn-small" style="margin-top:12px" href="tel:0346100087">Gọi ngay</a></div></div></section></div></main>
+<button class="btn btn-primary mobile-cart" onclick="scrollToCart()"><i class="fa-solid fa-basket-shopping"></i> Xem giỏ hàng · <span id="mobile-total">0đ</span></button>
+<footer class="footer"><div class="wrap">© 2026 Tiệm Nướng Nhà Ngân · Bản quyền thuộc về Hoàng Ngân</div></footer><div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div class="modal" id="login-modal"><div class="modal-box"><div class="modal-head"><h3>Đăng nhập quản trị</h3><button class="close" onclick="closeModal('login-modal')">×</button></div><p class="muted" style="font-size:12px">Đăng nhập bằng tài khoản chủ quán hoặc nhân viên được cấp.</p><div class="form-group"><label>Tên đăng nhập</label><input id="admin-username" class="field" autocomplete="username" placeholder="Tên tài khoản"></div><div class="form-group"><label>Mật khẩu</label><input id="admin-password" class="field" type="password" placeholder="Mật khẩu" onkeydown="if(event.key==='Enter')loginAdmin()"></div><button class="btn btn-primary" style="width:100%;margin-top:14px" onclick="loginAdmin()">Đăng nhập</button><div class="notice">Sử dụng tài khoản quản trị do chủ quán cung cấp hoặc tài khoản nhân viên được cấp.</div></div></div>
+<div class="modal" id="review-modal"><div class="modal-box"><div class="modal-head"><h3>Gửi đánh giá</h3><button class="close" onclick="closeModal('review-modal')">×</button></div><div class="form-group" style="margin-top:15px"><label>Tên hiển thị</label><input id="review-name" class="field" placeholder="Tên của bạn"></div><div class="form-group" style="margin-top:12px"><label>Chọn số sao</label><div class="rating-pick" id="rating-pick"><button onclick="setRating(1)">★</button><button onclick="setRating(2)">★</button><button onclick="setRating(3)">★</button><button onclick="setRating(4)">★</button><button class="selected" onclick="setRating(5)">★</button></div></div><div class="form-group" style="margin-top:12px"><label>Nội dung</label><textarea id="review-text" class="field" rows="3" placeholder="Chia sẻ cảm nhận của bạn..."></textarea></div><button class="btn btn-primary" style="width:100%;margin-top:14px" onclick="submitReview()">Gửi đánh giá</button></div></div>
+<script>
+'use strict';
 
-    <header>
-        <div class="header-container">
-            <div class="logo">
-                <i class="fa-solid fa-fire-burner"></i> Tiệm Nướng Nhà Ngân
-            </div>
-            <div class="header-right">
-                <div id="shop-status" class="status-badge">Đang tải...</div>
-                <div class="datetime-widget">
-                    <span><i class="fa-regular fa-calendar"></i> <span id="current-date">--/--/----</span></span>
-                    <span><i class="fa-regular fa-clock"></i> <span id="current-time">--:--:--</span></span>
-                </div>
-            </div>
-        </div>
-    </header>
+// v7.5 ULTRA: âm báo chỉ phát sau khi người dùng chủ động bật.
+let orderSoundEnabled=localStorage.getItem('nha_ngan_order_sound')==='1';
+let knownOrderIds=new Set(orders.map(o=>o.id));
+let audioCtx=null;
+function updateSoundButton(){
+ const b=document.getElementById('sound-toggle');if(!b)return;
+ b.setAttribute('aria-pressed',String(orderSoundEnabled));
+ b.innerHTML=orderSoundEnabled?'<i class="fa-solid fa-volume-high"></i> Âm báo: Bật':'<i class="fa-solid fa-volume-xmark"></i> Âm báo: Tắt';
+}
+function playOrderChime(){
+ if(!orderSoundEnabled)return;
+ try{
+  const Ctx=window.AudioContext||window.webkitAudioContext;if(!Ctx)return;
+  audioCtx=audioCtx||new Ctx();if(audioCtx.state==='suspended')audioCtx.resume();
+  const now=audioCtx.currentTime;
+  [660,880,1100].forEach((freq,i)=>{
+   const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();
+   osc.type='sine';osc.frequency.setValueAtTime(freq,now+i*.13);
+   gain.gain.setValueAtTime(.0001,now+i*.13);
+   gain.gain.exponentialRampToValueAtTime(.12,now+i*.13+.025);
+   gain.gain.exponentialRampToValueAtTime(.0001,now+i*.13+.24);
+   osc.connect(gain);gain.connect(audioCtx.destination);osc.start(now+i*.13);osc.stop(now+i*.13+.26);
+  });
+ }catch(e){/* Thiết bị không hỗ trợ âm thanh: bỏ qua an toàn. */}
+}
+function toggleOrderSound(){
+ orderSoundEnabled=!orderSoundEnabled;localStorage.setItem('nha_ngan_order_sound',orderSoundEnabled?'1':'0');
+ updateSoundButton();if(orderSoundEnabled)playOrderChime();toast(orderSoundEnabled?'Đã bật âm báo đơn hàng.':'Đã tắt âm báo đơn hàng.');
+}
+function watchNewOrders(){
+ window.addEventListener('storage',e=>{
+  if(e.key!==KEYS.orders||!e.newValue)return;
+  try{
+   const incoming=JSON.parse(e.newValue);if(!Array.isArray(incoming))return;
+   const fresh=incoming.filter(o=>o&&o.id&&!knownOrderIds.has(o.id));
+   if(fresh.length){fresh.forEach(o=>knownOrderIds.add(o.id));playOrderChime();if(adminLogged){orders=incoming;renderAdmin();v10RenderAll();}toast('Có '+fresh.length+' đơn hàng mới!');}
+  }catch(err){}
+ });
+}
+// Nền sao 3D dạng canvas, tự giảm tải khi tab ẩn.
+function initGalaxy(){
+ const canvas=document.getElementById('galaxy-canvas');if(!canvas)return;
+ const ctx=canvas.getContext('2d');if(!ctx)return;
+ let w=0,h=0,stars=[],raf=0;
+ const reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function resize(){
+  const dpr=Math.min(window.devicePixelRatio||1,1.5);w=innerWidth;h=innerHeight;
+  canvas.width=Math.floor(w*dpr);canvas.height=Math.floor(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);
+  const count=Math.min(150,Math.max(55,Math.floor(w*h/9500)));
+  stars=Array.from({length:count},()=>({x:Math.random()*w,y:Math.random()*h,z:Math.random()*1+.15,r:Math.random()*1.35+.25,a:Math.random()*.65+.2,phase:Math.random()*6.28}));
+ }
+ function draw(t){
+  ctx.clearRect(0,0,w,h);
+  const g=ctx.createRadialGradient(w*.52,h*.18,0,w*.52,h*.18,Math.max(w,h)*.75);
+  g.addColorStop(0,'rgba(70,52,140,.13)');g.addColorStop(.55,'rgba(20,35,75,.07)');g.addColorStop(1,'rgba(0,0,0,0)');
+  ctx.fillStyle=g;ctx.fillRect(0,0,w,h);
+  for(const s of stars){
+   const twinkle=reduced?1:(.65+.35*Math.sin(t*.0008+s.phase));
+   const y=reduced?s.y:(s.y+(t*.006*s.z))%(h+4);
+   ctx.beginPath();ctx.arc(s.x,y,s.r,0,Math.PI*2);
+   ctx.fillStyle=`rgba(${s.phase<2?'160,140,255':s.phase<4?'90,220,255':'255,180,220'},${s.a*twinkle})`;ctx.shadowBlur=7;ctx.shadowColor='#9b80ff';ctx.fill();ctx.shadowBlur=0;
+  }
+  if(!reduced&&!document.hidden)raf=requestAnimationFrame(draw);
+ }
+ resize();if(!reduced)raf=requestAnimationFrame(draw);else draw(0);
+ window.addEventListener('resize',()=>{cancelAnimationFrame(raf);resize();if(!reduced)raf=requestAnimationFrame(draw);else draw(0)});
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelAnimationFrame(raf);else if(!reduced)raf=requestAnimationFrame(draw)});
+}
 
-    <div class="hero">
-        <h1>TIỆM NƯỚNG NHÀ NGÂN</h1>
-        <p>Xiên que thơm phức - Đồ nướng đậm đà - Chuẩn vị Mỏ Cày, Vĩnh Long</p>
-    </div>
+// MAX: dữ liệu được lưu cục bộ trên thiết bị bằng LocalStorage.
+const ADMIN_USERNAME='Tiemnuongnhangan';
+const ADMIN_PASSWORD='0346100087ngan'; // Tài khoản quản trị do chủ quán cung cấp.
+const KEYS={dishes:'nha_ngan_v3_dishes',orders:'nha_ngan_v3_orders',reviews:'nha_ngan_v3_reviews',coupons:'nha_ngan_v3_coupons',ingredients:'nha_ngan_max_ingredients',staff:'nha_ngan_max_staff',logs:'nha_ngan_max_logs',expenses:'nha_ngan_max_expenses',bank:'nha_ngan_max_bank',sync:'nha_ngan_max_sync',members:'nha_ngan_max_members'};
+const defaultDishes=[
+{id:'d1',name:'Xiên Que Thập Cẩm',category:'xien-que',price:10000,img:'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80',desc:'Đa dạng viên chiên, bò viên, xúc xích nướng than hồng.',available:true},
+{id:'d2',name:'Bò Cuộn Nấm Kim Châm',category:'xien-que',price:15000,img:'https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=700&q=80',desc:'Thịt bò mềm ngọt cuộn nấm giòn, nướng thơm lừng.',available:true},
+{id:'d3',name:'Mực Nướng Sa Tế',category:'mon-nuong',price:110000,img:'https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=700&q=80',desc:'Mực tươi giòn sần sật tẩm ướp sa tế cay hấp dẫn.',available:true},
+{id:'d4',name:'Ba Chỉ Nướng BBQ',category:'mon-nuong',price:85000,img:'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80',desc:'Ba chỉ nướng sốt BBQ đậm vị, ăn kèm rau xanh.',available:true},
+{id:'d5',name:'Nước Ngọt',category:'do-uong',price:12000,img:'https://images.unsplash.com/photo-1581006852262-e4307cf6283a?auto=format&fit=crop&w=700&q=80',desc:'Nước giải khát mát lạnh dùng cùng món nướng.',available:true}
+];
+const read=(key,fallback=[])=>{try{const v=JSON.parse(localStorage.getItem(key));return Array.isArray(v)?v:fallback}catch{return fallback}};
+const save=(key,value)=>localStorage.setItem(key,JSON.stringify(value));
+// Tự chuyển các món do chủ quán đã đăng ở phiên bản cũ sang cấu trúc mới.
+if(!localStorage.getItem(KEYS.dishes)){
+ const legacy=read('nha_ngan_custom_menu',[]).map((d,i)=>({...d,id:'legacy-'+i,price:Number(String(d.price||'').replace(/[^0-9]/g,''))||0,available:true})).filter(d=>d.name&&d.price>0);
+ save(KEYS.dishes,[...defaultDishes,...legacy]);
+}
+const v10SampleDishes=[{"id":"sample-xien-que-01","name":"Xiên Que Cá Viên","category":"xien-que","price":8000,"img":"https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80","desc":"Cá viên dai ngon, nướng vàng thơm phết sốt.","available":true},{"id":"sample-xien-que-02","name":"Xiên Que Bò Viên","category":"xien-que","price":10000,"img":"https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=700&q=80","desc":"Bò viên dai giòn, nướng nóng hổi.","available":true},{"id":"sample-xien-que-03","name":"Xiên Que Tôm Viên","category":"xien-que","price":10000,"img":"https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=700&q=80","desc":"Tôm viên thơm ngọt, hợp ăn cùng tương ớt.","available":true},{"id":"sample-xien-que-04","name":"Xiên Que Hồ Lô","category":"xien-que","price":12000,"img":"https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80","desc":"Hồ lô nướng thơm, vị đậm đà.","available":true},{"id":"sample-xien-que-05","name":"Xiên Que Xúc Xích Đức","category":"xien-que","price":15000,"img":"https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=700&q=80","desc":"Xúc xích Đức nướng xém cạnh, thơm lừng.","available":true},{"id":"sample-xien-que-06","name":"Xiên Que Thanh Cua","category":"xien-que","price":10000,"img":"https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80","desc":"Thanh cua nướng nhẹ, mềm ngọt.","available":true},{"id":"sample-xien-que-07","name":"Xiên Que Đậu Bắp","category":"xien-que","price":8000,"img":"https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80","desc":"Đậu bắp tươi nướng giòn, thanh vị.","available":true},{"id":"sample-xien-que-08","name":"Xiên Que Nấm Kim Châm","category":"xien-que","price":12000,"img":"https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=700&q=80","desc":"Nấm kim châm cuộn gọn, nướng thơm.","available":true},{"id":"sample-xien-que-09","name":"Xiên Que Ba Chỉ Cuộn Nấm","category":"xien-que","price":18000,"img":"https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=700&q=80","desc":"Ba chỉ cuộn nấm mềm béo, mọng nước.","available":true},{"id":"sample-xien-que-10","name":"Xiên Que Bò Cuộn Đậu Bắp","category":"xien-que","price":18000,"img":"https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80","desc":"Thịt bò cuộn đậu bắp, thơm ngọt.","available":true},{"id":"sample-xien-que-11","name":"Xiên Que Chả Cá","category":"xien-que","price":10000,"img":"https://images.unsplash.com/photo-1515003197210-e0cd7184f8f0?auto=format&fit=crop&w=700&q=80","desc":"Chả cá nướng vàng, dai thơm.","available":true},{"id":"sample-xien-que-12","name":"Xiên Que Tôm Sú","category":"xien-que","price":25000,"img":"https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=700&q=80","desc":"Tôm sú xiên que tươi ngọt, nướng vừa chín.","available":true},{"id":"sample-xien-que-13","name":"Xiên Que Mực Viên","category":"xien-que","price":12000,"img":"https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=700&q=80","desc":"Mực viên dai giòn, đậm vị biển.","available":true},{"id":"sample-xien-que-14","name":"Xiên Que Phô Mai","category":"xien-que","price":15000,"img":"https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80","desc":"Viên phô mai béo thơm, kéo sợi hấp dẫn.","available":true},{"id":"sample-xien-que-15","name":"Xiên Que Khoai Tây","category":"xien-que","price":10000,"img":"https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80","desc":"Khoai tây xiên que bùi mềm, nướng vàng.","available":true},{"id":"sample-xien-que-16","name":"Xiên Que Bắp Non","category":"xien-que","price":10000,"img":"https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=700&q=80","desc":"Bắp non nướng thơm, vị ngọt tự nhiên.","available":true},{"id":"sample-xien-que-17","name":"Xiên Que Cánh Gà","category":"xien-que","price":22000,"img":"https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=700&q=80","desc":"Cánh gà xiên que ướp gia vị đậm đà.","available":true},{"id":"sample-xien-que-18","name":"Xiên Que Thịt Heo","category":"xien-que","price":18000,"img":"https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80","desc":"Thịt heo xiên que nướng mềm, thơm.","available":true},{"id":"sample-xien-que-19","name":"Xiên Que Chả Lụa","category":"xien-que","price":10000,"img":"https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80","desc":"Chả lụa nướng xém cạnh, ăn vui miệng.","available":true},{"id":"sample-xien-que-20","name":"Xiên Que Thập Cẩm Đặc Biệt","category":"xien-que","price":25000,"img":"https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80","desc":"Tổng hợp nhiều loại xiên que được yêu thích.","available":true},{"id":"sample-mon-nuong-01","name":"Bạch Tuộc Nướng Sa Tế","category":"mon-nuong","price":95000,"img":"https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80","desc":"Bạch tuộc giòn sần sật, sốt sa tế cay thơm.","available":true},{"id":"sample-mon-nuong-02","name":"Tôm Nướng Muối Ớt","category":"mon-nuong","price":110000,"img":"https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=700&q=80","desc":"Tôm tươi nướng muối ớt đậm đà.","available":true},{"id":"sample-mon-nuong-03","name":"Cánh Gà Nướng Mật Ong","category":"mon-nuong","price":75000,"img":"https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=700&q=80","desc":"Cánh gà vàng óng, vị ngọt mặn hài hòa.","available":true},{"id":"sample-mon-nuong-04","name":"Đùi Gà Nướng BBQ","category":"mon-nuong","price":85000,"img":"https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80","desc":"Đùi gà ướp BBQ, nướng mềm mọng.","available":true},{"id":"sample-mon-nuong-05","name":"Sườn Heo Nướng Mật Ong","category":"mon-nuong","price":99000,"img":"https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=700&q=80","desc":"Sườn heo nướng mềm, thơm mùi mật ong.","available":true},{"id":"sample-mon-nuong-06","name":"Sườn Cay Nướng","category":"mon-nuong","price":99000,"img":"https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80","desc":"Sườn nướng cay đậm vị dành cho tín đồ ăn cay.","available":true},{"id":"sample-mon-nuong-07","name":"Ba Chỉ Nướng Ngũ Vị","category":"mon-nuong","price":85000,"img":"https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80","desc":"Ba chỉ thái lát, ướp ngũ vị hương.","available":true},{"id":"sample-mon-nuong-08","name":"Thịt Heo Nướng Riềng Mẻ","category":"mon-nuong","price":85000,"img":"https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=700&q=80","desc":"Thịt heo nướng riềng mẻ thơm đặc trưng.","available":true},{"id":"sample-mon-nuong-09","name":"Bò Nướng Lá Lốt","category":"mon-nuong","price":95000,"img":"https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=700&q=80","desc":"Bò cuốn lá lốt nướng thơm lừng.","available":true},{"id":"sample-mon-nuong-10","name":"Bò Nướng Tảng","category":"mon-nuong","price":135000,"img":"https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80","desc":"Thịt bò nướng tảng, mềm ngọt.","available":true},{"id":"sample-mon-nuong-11","name":"Bò Nướng Phô Mai","category":"mon-nuong","price":115000,"img":"https://images.unsplash.com/photo-1515003197210-e0cd7184f8f0?auto=format&fit=crop&w=700&q=80","desc":"Bò nướng phủ phô mai béo thơm.","available":true},{"id":"sample-mon-nuong-12","name":"Mực Nướng Muối Ớt","category":"mon-nuong","price":110000,"img":"https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=700&q=80","desc":"Mực tươi nướng muối ớt cay nhẹ.","available":true},{"id":"sample-mon-nuong-13","name":"Mực Nướng Sa Tế","category":"mon-nuong","price":110000,"img":"https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=700&q=80","desc":"Mực tươi giòn sần sật tẩm ướp sa tế.","available":true},{"id":"sample-mon-nuong-14","name":"Cá Basa Nướng Giấy Bạc","category":"mon-nuong","price":89000,"img":"https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80","desc":"Cá basa mềm béo, nướng giấy bạc giữ vị ngọt.","available":true},{"id":"sample-mon-nuong-15","name":"Cá Kèo Nướng Muối Ớt","category":"mon-nuong","price":99000,"img":"https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80","desc":"Cá kèo nướng thơm, da giòn hấp dẫn.","available":true},{"id":"sample-mon-nuong-16","name":"Nấm Đùi Gà Nướng","category":"mon-nuong","price":65000,"img":"https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=700&q=80","desc":"Nấm đùi gà nướng thơm, vị ngọt tự nhiên.","available":true},{"id":"sample-mon-nuong-17","name":"Rau Củ Nướng Thập Cẩm","category":"mon-nuong","price":59000,"img":"https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=700&q=80","desc":"Rau củ theo mùa nướng thơm, cân bằng bữa ăn.","available":true},{"id":"sample-mon-nuong-18","name":"Chân Gà Nướng","category":"mon-nuong","price":65000,"img":"https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80","desc":"Chân gà nướng dai giòn, thấm gia vị.","available":true},{"id":"sample-mon-nuong-19","name":"Ếch Nướng Sa Tế","category":"mon-nuong","price":105000,"img":"https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80","desc":"Thịt ếch săn chắc, nướng sa tế thơm cay.","available":true},{"id":"sample-mon-nuong-20","name":"Combo Nướng Nhà Ngân","category":"mon-nuong","price":189000,"img":"https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80","desc":"Combo món nướng tổng hợp dành cho nhóm bạn.","available":true},{"id":"sample-do-uong-01","name":"Trà Tắc","category":"do-uong","price":12000,"img":"https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=700&q=80","desc":"Trà tắc chua ngọt, giải khát mát lành.","available":true},{"id":"sample-do-uong-02","name":"Trà Đào","category":"do-uong","price":18000,"img":"https://images.unsplash.com/photo-1513558161293-cdaf765edfd47?auto=format&fit=crop&w=700&q=80","desc":"Trà đào thơm dịu, kèm vị đào ngọt nhẹ.","available":true},{"id":"sample-do-uong-03","name":"Trà Vải","category":"do-uong","price":18000,"img":"https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=700&q=80","desc":"Trà vải thanh mát, thơm hương trái cây.","available":true},{"id":"sample-do-uong-04","name":"Trà Chanh","category":"do-uong","price":12000,"img":"https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=80","desc":"Trà chanh tươi mát, chua ngọt hài hòa.","available":true},{"id":"sample-do-uong-05","name":"Trà Sữa Truyền Thống","category":"do-uong","price":22000,"img":"https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=700&q=80","desc":"Trà sữa béo thơm, vị trà đậm vừa.","available":true},{"id":"sample-do-uong-06","name":"Trà Sữa Thái Xanh","category":"do-uong","price":22000,"img":"https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=700&q=80","desc":"Trà sữa Thái xanh thơm béo.","available":true},{"id":"sample-do-uong-07","name":"Nước Suối","category":"do-uong","price":8000,"img":"https://images.unsplash.com/photo-1543255006-d6395b6f1171?auto=format&fit=crop&w=700&q=80","desc":"Nước suối đóng chai, dùng kèm món nướng.","available":true},{"id":"sample-do-uong-08","name":"Coca-Cola","category":"do-uong","price":12000,"img":"https://images.unsplash.com/photo-1513558161293-cdaf765edfd47?auto=format&fit=crop&w=700&q=80","desc":"Nước ngọt có gas mát lạnh.","available":true},{"id":"sample-do-uong-09","name":"Pepsi","category":"do-uong","price":12000,"img":"https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=700&q=80","desc":"Pepsi ướp lạnh, giải khát sảng khoái.","available":true},{"id":"sample-do-uong-10","name":"7Up","category":"do-uong","price":12000,"img":"https://images.unsplash.com/photo-14996300e5f0e2f9a?auto=format&fit=crop&w=700&q=80","desc":"Nước chanh có gas thanh mát.","available":true},{"id":"sample-do-uong-11","name":"Sting Dâu","category":"do-uong","price":12000,"img":"https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=80","desc":"Nước tăng lực vị dâu, uống lạnh ngon hơn.","available":true},{"id":"sample-do-uong-12","name":"Revive","category":"do-uong","price":12000,"img":"https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=700&q=80","desc":"Nước uống bù khoáng vị thanh mát.","available":true},{"id":"sample-do-uong-13","name":"Nước Cam Ép","category":"do-uong","price":20000,"img":"https://images.unsplash.com/photo-1543255006-d6395b6f1171?auto=format&fit=crop&w=700&q=80","desc":"Nước cam thơm, vị chua ngọt tự nhiên.","available":true},{"id":"sample-do-uong-14","name":"Nước Ép Dưa Hấu","category":"do-uong","price":20000,"img":"https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=700&q=80","desc":"Dưa hấu ép tươi, ngọt mát.","available":true},{"id":"sample-do-uong-15","name":"Nước Ép Ổi","category":"do-uong","price":20000,"img":"https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=700&q=80","desc":"Nước ép ổi thơm nhẹ, dễ uống.","available":true},{"id":"sample-do-uong-16","name":"Chanh Dây Đá","category":"do-uong","price":18000,"img":"https://images.unsplash.com/photo-1513558161293-cdaf765edfd47?auto=format&fit=crop&w=700&q=80","desc":"Chanh dây chua dịu, thơm mát.","available":true},{"id":"sample-do-uong-17","name":"Sữa Đậu Nành","category":"do-uong","price":12000,"img":"https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=700&q=80","desc":"Sữa đậu nành thơm béo, uống lạnh.","available":true},{"id":"sample-do-uong-18","name":"Yaourt Đá","category":"do-uong","price":18000,"img":"https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=700&q=80","desc":"Sữa chua đá chua ngọt, mát lạnh.","available":true},{"id":"sample-do-uong-19","name":"Soda Việt Quất","category":"do-uong","price":22000,"img":"https://images.unsplash.com/photo-1543255006-d6395b6f1171?auto=format&fit=crop&w=700&q=80","desc":"Soda việt quất sủi bọt, thơm trái cây.","available":true},{"id":"sample-do-uong-20","name":"Soda Chanh","category":"do-uong","price":20000,"img":"https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=700&q=80","desc":"Soda chanh tươi mát, sảng khoái.","available":true}];
+let dishes=read(KEYS.dishes,defaultDishes);if(!dishes.length)dishes=defaultDishes;
+// Bổ sung 60 món mẫu một lần; không ghi đè món, giá hoặc trạng thái do chủ quán đã chỉnh.
+const v10ExistingIds=new Set(dishes.map(d=>d.id));
+const v10NewSamples=v10SampleDishes.filter(d=>!v10ExistingIds.has(d.id));
+if(v10NewSamples.length){dishes=[...dishes,...v10NewSamples];save(KEYS.dishes,dishes);}
 
-    <div class="container">
-        <!-- Admin Section -->
-        <div class="admin-section">
-            <h2 class="section-title" style="margin-bottom: 10px; font-size: 18px;">QUẢN LÝ / ĐĂNG MÓN MỚI</h2>
-            <form id="add-dish-form" class="admin-form" onsubmit="handleAddNewDish(event)">
-                <div class="form-group">
-                    <label>Tên món ăn</label>
-                    <input type="text" id="dish-name" class="form-control" placeholder="VD: Bạch tuộc nướng" required>
-                </div>
-                <div class="form-group">
-                    <label>Danh mục</label>
-                    <select id="dish-category" class="form-control">
-                        <option value="xien-que">Xiên Que</option>
-                        <option value="mon-nuong">Món Nướng</option>
-                        <option value="do-uong">Đồ Uống</option>
-                    </select>
-                </div>
-                <div class="form-group">
-                    <label>Giá tiền</label>
-                    <input type="text" id="dish-price" class="form-control" placeholder="VD: 75.000đ" required>
-                </div>
-                <div class="form-group">
-                    <label>Link hình ảnh (URL)</label>
-                    <input type="url" id="dish-img" class="form-control" placeholder="https://...">
-                </div>
-                <div class="form-group" style="grid-column: 1 / -1;">
-                    <label>Mô tả ngắn</label>
-                    <input type="text" id="dish-desc" class="form-control" placeholder="Mô tả hương vị món ăn..." required>
-                </div>
-                <button type="submit" class="btn-submit"><i class="fa-solid fa-plus"></i> Đăng Món Mới (Lưu LocalStorage)</button>
-            </form>
-        </div>
+let orders=read(KEYS.orders,[]),reviews=read(KEYS.reviews,[]),coupons=read(KEYS.coupons,[{code:'NGAN10',percent:10,cap:30000,active:true}]);
+let cart={},category='all',appliedCoupon=null,rating=5,adminLogged=false,currentUser={name:'Chủ quán',role:'owner',user:'owner'};
+let ingredients=read(KEYS.ingredients,[]),staff=read(KEYS.staff,[]),logs=read(KEYS.logs,[]),expenses=read(KEYS.expenses,[]),members=read(KEYS.members,[]),bank=JSON.parse(localStorage.getItem(KEYS.bank)||'null')||{code:'',account:'',owner:''};
+const money=n=>new Intl.NumberFormat('vi-VN').format(Math.max(0,Number(n)||0))+'đ';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function toast(msg){const el=document.getElementById('toast');el.textContent=msg;el.classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove('show'),2800)}
+function updateClock(){const n=new Date();document.getElementById('clock').textContent=n.toLocaleDateString('vi-VN')+' · '+n.toLocaleTimeString('vi-VN');const h=n.getHours(),open=h>=15&&h<23;document.getElementById('shop-status').textContent=open?'● Đang mở cửa':'● Đã đóng cửa';document.getElementById('shop-status').style.color=open?'var(--green)':'#ff8a76'}
+function renderMenu(){const q=document.getElementById('search').value.trim().toLowerCase(),list=dishes.filter(d=>(category==='all'||d.category===category)&&(`${d.name} ${d.desc}`.toLowerCase().includes(q)));const grid=document.getElementById('menu-grid');if(!list.length){grid.innerHTML='<div class="empty">Không tìm thấy món phù hợp.</div>';return}grid.innerHTML=list.map(d=>{const avg=reviews.filter(r=>r.dishId===d.id).reduce((a,r)=>a+r.rating,0),count=reviews.filter(r=>r.dishId===d.id).length;return `<article class="dish"><img class="dish-img" src="${esc(d.img||'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=700')}" alt="${esc(d.name)}" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=700'"><div class="dish-content"><div class="dish-top"><div><h3>${esc(d.name)}</h3><div class="stars">${count?'★'.repeat(Math.round(avg/count))+'☆'.repeat(5-Math.round(avg/count))+' · '+count+' đánh giá':'Chưa có đánh giá'}</div></div><span class="stock ${d.available?'':'out'}">${d.available?'CÒN MÓN':'HẾT MÓN'}</span></div><p class="dish-desc">${esc(d.desc)}</p><div class="dish-bottom"><span class="price">${money(d.price)}</span><button class="btn btn-primary btn-small" ${d.available?'':'disabled'} onclick="addToCart('${esc(d.id)}')">${d.available?'<i class="fa-solid fa-plus"></i> Thêm món':'Tạm hết'}</button></div></div></article>`}).join('')}
+function setCategory(cat,el){category=cat;document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));if(el)el.classList.add('active');renderMenu()}
+function addToCart(id){const d=dishes.find(x=>x.id===id);if(!d||!d.available)return toast('Món này hiện đã hết.');cart[id]=(cart[id]||0)+1;renderCart();toast('Đã thêm '+d.name+' vào giỏ hàng.')}
+function changeQty(id,delta){cart[id]=(cart[id]||0)+delta;if(cart[id]<=0)delete cart[id];renderCart()}
+function cartSubtotal(){return Object.entries(cart).reduce((sum,[id,qty])=>sum+(dishes.find(d=>d.id===id)?.price||0)*qty,0)}
+function calcDiscount(){if(!appliedCoupon)return 0;return Math.min(Math.round(cartSubtotal()*appliedCoupon.percent/100),appliedCoupon.cap||Infinity)}
+function renderCart(){const entries=Object.entries(cart).filter(([id,q])=>q>0&&dishes.some(d=>d.id===id));cart=Object.fromEntries(entries);const list=document.getElementById('cart-list');list.innerHTML=entries.length?entries.map(([id,q])=>{const d=dishes.find(x=>x.id===id);return `<div class="cart-row"><img src="${esc(d.img)}" alt=""><div class="cart-row-info"><b>${esc(d.name)}</b><small>${money(d.price)} / món</small></div><div class="qty"><button onclick="changeQty('${esc(id)}',-1)">−</button><b>${q}</b><button onclick="changeQty('${esc(id)}',1)">+</button></div></div>`}).join(''):'<div class="empty">Giỏ hàng đang trống. Chọn món ngon ở thực đơn nhé!</div>';const sub=cartSubtotal(),discount=calcDiscount(),total=sub-discount;document.getElementById('cart-count').textContent=entries.reduce((a,[,q])=>a+q,0);document.getElementById('subtotal').textContent=money(sub);document.getElementById('discount').textContent='−'+money(discount);document.getElementById('total').textContent=money(total);document.getElementById('mobile-total').textContent=money(total);if(document.getElementById('payment-method')?.value==='Chuyển khoản QR')updateCustomerQR()}
+function applyCoupon(){const code=document.getElementById('coupon-code').value.trim().toUpperCase(),c=coupons.find(x=>x.code===code&&x.active);if(!c){appliedCoupon=null;document.getElementById('coupon-message').textContent='Mã không hợp lệ hoặc đã ngừng hoạt động.';renderCart();return}appliedCoupon=c;document.getElementById('coupon-message').textContent=`Đã áp dụng ${c.code}: giảm ${c.percent}%, tối đa ${money(c.cap)}.`;renderCart()}
+function placeOrder(){const entries=Object.entries(cart);if(!entries.length)return toast('Bạn chưa chọn món nào.');const name=document.getElementById('customer-name').value.trim(),phone=document.getElementById('customer-phone').value.trim(),fulfillment=document.getElementById('fulfillment').value,address=document.getElementById('customer-address').value.trim();if(!name||!phone)return toast('Vui lòng nhập tên và số điện thoại.');if(!/^[0-9+\s().-]{8,15}$/.test(phone))return toast('Số điện thoại chưa hợp lệ.');if(fulfillment==='Giao hàng'&&!address)return toast('Vui lòng nhập địa chỉ giao hàng.');for(const [id] of entries){if(!dishes.find(d=>d.id===id)?.available)return toast('Có món vừa hết hàng. Vui lòng kiểm tra giỏ.')}const items=entries.map(([id,qty])=>{const d=dishes.find(x=>x.id===id);return {id,name:d.name,price:d.price,cost:Number(d.cost)||0,qty}});const subtotal=cartSubtotal(),discount=calcDiscount();const order={id:'NG'+Date.now().toString().slice(-8),createdAt:new Date().toISOString(),name,phone,fulfillment,address,note:document.getElementById('customer-note').value.trim(),items,subtotal,discount,total:subtotal-discount,status:'Chờ xác nhận',deliveryStatus:fulfillment==='Giao hàng'?'Chờ lấy hàng':'Tại quán',shippingFee:0,paymentMethod:document.getElementById('payment-method')?.value||'Tiền mặt',paymentStatus:'Chưa thanh toán',paymentRef:'NGAN'+Date.now().toString().slice(-8)};orders.unshift(order);save(KEYS.orders,orders);knownOrderIds.add(order.id);playOrderChime();logAction('Khách đặt đơn',order.id);cart={};appliedCoupon=null;document.getElementById('coupon-code').value='';document.getElementById('coupon-message').textContent='Mã mẫu: NGAN10 giảm 10% (tối đa 30.000đ).';renderCart();toast('Đặt món thành công! Mã đơn: '+order.id);if(adminLogged){renderAdmin();v10RenderAll();}}
+function scrollToCart(){document.getElementById('cart').scrollIntoView({behavior:'smooth'})}
+function openLogin(){document.getElementById('login-modal').classList.add('open');document.getElementById('admin-username').focus()}function closeModal(id){document.getElementById(id).classList.remove('open')}
+function loginAdmin(){const pass=document.getElementById('admin-password').value,user=document.getElementById('admin-username').value.trim();let found=null;if(user===ADMIN_USERNAME&&pass===ADMIN_PASSWORD)found={name:'Chủ quán',role:'owner',user:ADMIN_USERNAME};else found=staff.find(x=>x.user===user&&x.pass===pass);if(!found){toast('Mật khẩu không chính xác.');return}currentUser=found;adminLogged=true;closeModal('login-modal');document.getElementById('admin-auth').hidden=true;document.getElementById('admin-logged').hidden=false;document.getElementById('admin-area').hidden=false;document.getElementById('admin-password').value='';document.getElementById('admin-username').value='';applyRolePermissions();logAction('Đăng nhập',found.user||found.name);renderAdmin();v10RenderAll();toast('Đăng nhập thành công: '+found.name)}
+function applyRolePermissions(){document.querySelectorAll('.admin-tab').forEach(b=>{const t=b.textContent.trim();if(currentUser.role==='staff'&&['Thực đơn & kho','Mã giảm giá','Tài chính','Nhân viên','Đồng bộ'].includes(t))b.hidden=true;else if(currentUser.role==='manager'&&['Tài chính','Nhân viên','Đồng bộ'].includes(t))b.hidden=true;else b.hidden=false})}
+function logoutAdmin(){logAction('Đăng xuất',currentUser.user||currentUser.name);adminLogged=false;currentUser={name:'Chủ quán',role:'owner',user:'owner'};document.getElementById('admin-auth').hidden=false;document.getElementById('admin-logged').hidden=true;document.getElementById('admin-area').hidden=true;toast('Đã đăng xuất.')}
+function showAdminTab(name,btn){document.querySelectorAll('.admin-tab').forEach(x=>x.classList.remove('active'));document.querySelectorAll('.admin-content').forEach(x=>x.classList.remove('active'));btn.classList.add('active');document.getElementById('tab-'+name).classList.add('active')}
+function renderAdmin(){if(!adminLogged)return;document.getElementById('stat-revenue').textContent=money(orders.filter(o=>o.status==='Hoàn tất').reduce((s,o)=>s+o.total,0));document.getElementById('stat-orders').textContent=orders.length;document.getElementById('stat-pending').textContent=orders.filter(o=>o.status==='Chờ xác nhận'||o.status==='Đang chuẩn bị').length;document.getElementById('stat-dishes').textContent=dishes.filter(d=>d.available).length;document.getElementById('orders-body').innerHTML=orders.length?orders.map(o=>`<tr><td><b>${esc(o.id)}</b><br><small>${new Date(o.createdAt).toLocaleString('vi-VN')}</small></td><td>${esc(o.name)}<br>${esc(o.phone)}<br><small>${esc(o.fulfillment)} ${esc(o.address||'')}</small></td><td>${o.items.map(i=>`${esc(i.name)} × ${i.qty}`).join('<br>')}</td><td><b>${money(o.total)}</b><br><button class="btn btn-ghost btn-small" onclick="printInvoice('${esc(o.id)}')">In hóa đơn</button> <button class="btn btn-primary btn-small" onclick="v10ShowOrderQR('${esc(o.id)}')">QR đơn</button></td><td><span class="order-status ${o.status==='Hoàn tất'?'done':o.status==='Đã hủy'?'cancel':''}">${esc(o.status)}</span></td><td><select class="field" style="min-width:125px;padding:7px" onchange="updateOrder('${esc(o.id)}',this.value)">${['Chờ xác nhận','Đang chuẩn bị','Hoàn tất','Đã hủy'].map(s=>`<option ${o.status===s?'selected':''}>${s}</option>`).join('')}</select></td></tr>`).join(''):'<tr><td colspan="6">Chưa có đơn hàng.</td></tr>';document.getElementById('inventory-body').innerHTML=dishes.map(d=>`<tr><td>${esc(d.name)}<br><small>${esc(d.category)}</small></td><td>${money(d.price)}</td><td><span class="order-status ${d.available?'done':'cancel'}">${d.available?'Đang bán':'Hết món'}</span></td><td><button class="btn btn-ghost btn-small" onclick="toggleStock('${esc(d.id)}')">${d.available?'Đánh dấu hết':'Mở bán lại'}</button> <button class="btn btn-danger btn-small" onclick="removeDish('${esc(d.id)}')">Xóa</button></td></tr>`).join('');document.getElementById('coupon-body').innerHTML=coupons.map(c=>`<tr><td><b>${esc(c.code)}</b></td><td>${c.percent}%</td><td>${money(c.cap)}</td><td>${c.active?'Đang dùng':'Đã tắt'}</td><td><button class="btn btn-ghost btn-small" onclick="toggleCoupon('${esc(c.code)}')">${c.active?'Tắt':'Bật'}</button></td></tr>`).join('');renderMaxAdmin()}
+function updateOrder(id,status){const o=orders.find(x=>x.id===id);if(!o)return;const was=o.status;o.status=status;if(status==='Hoàn tất'&&was!=='Hoàn tất'){const m=members.find(x=>x.phone===o.phone)||{name:o.name,phone:o.phone,points:0,orders:0};m.name=o.name;m.points+=Math.floor(o.total/10000);m.orders++;if(!members.some(x=>x.phone===o.phone))members.push(m);save(KEYS.members,members)}save(KEYS.orders,orders);logAction('Cập nhật đơn',id+' → '+status);renderAdmin();toast('Đã cập nhật trạng thái đơn.')}
+function toggleStock(id){const d=dishes.find(x=>x.id===id);if(!d)return;d.available=!d.available;save(KEYS.dishes,dishes);renderMenu();renderAdmin();toast(d.available?'Đã mở bán món.':'Đã thông báo món hết hàng.')}
+function removeDish(id){if(!confirm('Xóa món này khỏi thực đơn?'))return;dishes=dishes.filter(d=>d.id!==id);delete cart[id];save(KEYS.dishes,dishes);renderMenu();renderCart();renderAdmin()}
+document.getElementById('dish-form').addEventListener('submit',e=>{e.preventDefault();const price=Number(document.getElementById('new-price').value);if(!Number.isFinite(price)||price<=0)return toast('Giá món không hợp lệ.');dishes.push({id:'m'+Date.now(),name:document.getElementById('new-name').value.trim(),category:document.getElementById('new-category').value,price,cost:Number(document.getElementById('new-cost').value)||0,img:document.getElementById('new-img').value.trim(),desc:document.getElementById('new-desc').value.trim(),available:true});save(KEYS.dishes,dishes);e.target.reset();renderMenu();renderAdmin();toast('Đã thêm món mới.')});
+document.getElementById('coupon-form').addEventListener('submit',e=>{e.preventDefault();const code=document.getElementById('new-coupon').value.trim().toUpperCase(),percent=Number(document.getElementById('new-percent').value),cap=Number(document.getElementById('new-cap').value);if(coupons.some(c=>c.code===code))return toast('Mã này đã tồn tại.');coupons.push({code,percent,cap,active:true});save(KEYS.coupons,coupons);e.target.reset();renderAdmin();toast('Đã tạo mã giảm giá.')});
+function toggleCoupon(code){const c=coupons.find(x=>x.code===code);if(c)c.active=!c.active;save(KEYS.coupons,coupons);renderAdmin()}
+function openReview(){document.getElementById('review-modal').classList.add('open')}
+function setRating(n){rating=n;document.querySelectorAll('#rating-pick button').forEach((b,i)=>b.classList.toggle('selected',i<n))}
+function submitReview(){const name=document.getElementById('review-name').value.trim(),text=document.getElementById('review-text').value.trim();if(!name||!text)return toast('Vui lòng nhập tên và nội dung đánh giá.');reviews.unshift({id:Date.now(),name,text,rating,dishId:null,createdAt:new Date().toISOString()});save(KEYS.reviews,reviews);document.getElementById('review-name').value='';document.getElementById('review-text').value='';closeModal('review-modal');renderReviews();renderMenu();toast('Cảm ơn bạn đã gửi đánh giá!')}
+function renderReviews(){const list=document.getElementById('review-list');list.innerHTML=reviews.length?reviews.slice(0,9).map(r=>`<article class="review"><div style="color:var(--gold)">${'★'.repeat(r.rating)}${'☆'.repeat(5-r.rating)}</div><strong>${esc(r.name)}</strong><p>${esc(r.text)}</p><small class="muted">${new Date(r.createdAt).toLocaleDateString('vi-VN')}</small></article>`).join(''):'<div class="empty" style="grid-column:1/-1">Chưa có đánh giá. Hãy là người đầu tiên chia sẻ cảm nhận nhé!</div>'}
 
-        <h2 class="section-title">MENU THỰC ĐƠN</h2>
+function logAction(action,detail=''){logs.unshift({at:new Date().toISOString(),user:currentUser?.user||'khách',action,detail});logs=logs.slice(0,500);save(KEYS.logs,logs)}
+function renderMaxAdmin(){
+ const completed=orders.filter(o=>o.status==='Hoàn tất'),revenue=completed.reduce((a,o)=>a+o.total,0),ingredientCost=completed.reduce((a,o)=>a+(o.items||[]).reduce((b,it)=>b+(Number(it.cost)||0)*it.qty,0),0),other=expenses.reduce((a,x)=>a+x.amount,0);
+ document.getElementById('finance-revenue').textContent=money(revenue);document.getElementById('finance-cost').textContent=money(ingredientCost);document.getElementById('finance-profit').textContent=money(revenue-ingredientCost-other);document.getElementById('finance-count').textContent=completed.length;document.getElementById('expense-total').textContent='Tổng chi phí khác: '+money(other);
+ document.getElementById('delivery-body').innerHTML=orders.filter(o=>o.fulfillment==='Giao hàng').map(o=>`<tr><td><b>${esc(o.id)}</b><br>${new Date(o.createdAt).toLocaleDateString('vi-VN')}</td><td>${esc(o.name)} · ${esc(o.phone)}<br>${esc(o.address||'')}</td><td><input class="field" style="width:95px" type="number" min="0" value="${Number(o.shippingFee)||0}" onchange="setShipping('${esc(o.id)}',this.value)"></td><td><select class="field" onchange="setDelivery('${esc(o.id)}',this.value)">${['Chờ lấy hàng','Đang giao','Đã giao','Giao thất bại'].map(x=>`<option ${o.deliveryStatus===x?'selected':''}>${x}</option>`).join('')}</select></td><td><button class="btn btn-ghost btn-small" onclick="printInvoice('${esc(o.id)}')">In hóa đơn</button></td></tr>`).join('')||'<tr><td colspan="5">Chưa có đơn giao hàng.</td></tr>';
+ document.getElementById('ingredients-body').innerHTML=ingredients.map(x=>`<tr><td>${esc(x.name)}<br><small>${esc(x.unit)}</small></td><td>${x.qty}</td><td><span class="order-status ${x.qty<=x.min?'cancel':'done'}">${x.qty<=x.min?'Sắp hết':'Đủ hàng'}</span></td><td>${money(x.cost)}</td><td><button class="btn btn-ghost btn-small" onclick="adjustIngredient('${esc(x.id)}')">Nhập/xuất</button> <button class="btn btn-danger btn-small" onclick="deleteIngredient('${esc(x.id)}')">Xóa</button></td></tr>`).join('')||'<tr><td colspan="5">Chưa có nguyên liệu.</td></tr>';
+ document.getElementById('loyalty-count').textContent=members.length;document.getElementById('loyalty-points').textContent=members.reduce((a,x)=>a+x.points,0);document.getElementById('loyalty-body').innerHTML=members.map(m=>`<tr><td>${esc(m.name)}</td><td>${esc(m.phone)}</td><td>${m.orders||0}</td><td><b>${m.points||0}</b></td><td><span class="role-chip">${m.points>=500?'VIP':m.points>=100?'Vàng':'Thành viên'}</span></td></tr>`).join('')||'<tr><td colspan="5">Chưa có thành viên.</td></tr>';
+ document.getElementById('staff-body').innerHTML=staff.map(x=>`<tr><td>${esc(x.name)}</td><td>${esc(x.user)}</td><td>${x.role==='manager'?'Quản lý':'Nhân viên'}</td><td><button class="btn btn-danger btn-small" onclick="removeStaff('${esc(x.user)}')">Xóa</button></td></tr>`).join('')||'<tr><td colspan="4">Chưa tạo tài khoản nhân viên.</td></tr>';
+ document.getElementById('logs-body').innerHTML=logs.slice(0,100).map(x=>`<tr><td>${new Date(x.at).toLocaleString('vi-VN')}</td><td>${esc(x.user)}</td><td>${esc(x.action)}</td><td>${esc(x.detail)}</td></tr>`).join('')||'<tr><td colspan="4">Chưa có hoạt động.</td></tr>';
+ document.getElementById('bank-code').value=bank.code||'';document.getElementById('bank-account').value=bank.account||'';document.getElementById('bank-owner').value=bank.owner||'';renderBankPreview();
+}
+function setShipping(id,v){const o=orders.find(x=>x.id===id);if(!o)return;o.shippingFee=Math.max(0,Number(v)||0);o.total=(o.subtotal||0)-(o.discount||0)+o.shippingFee;save(KEYS.orders,orders);logAction('Cập nhật phí giao',id+' '+o.shippingFee);renderAdmin()}
+function setDelivery(id,v){const o=orders.find(x=>x.id===id);if(!o)return;o.deliveryStatus=v;save(KEYS.orders,orders);logAction('Cập nhật giao hàng',id+' '+v);renderMaxAdmin()}
+function addExpense(){const amount=Number(document.getElementById('other-expense').value);if(!amount||amount<0)return toast('Nhập số chi phí hợp lệ.');expenses.push({amount,at:new Date().toISOString()});save(KEYS.expenses,expenses);document.getElementById('other-expense').value='';logAction('Ghi chi phí',money(amount));renderMaxAdmin()}
+document.getElementById('ingredient-form').addEventListener('submit',e=>{e.preventDefault();const x={id:'ing'+Date.now(),name:document.getElementById('ingredient-name').value.trim(),unit:document.getElementById('ingredient-unit').value.trim(),qty:Number(document.getElementById('ingredient-qty').value),min:Number(document.getElementById('ingredient-min').value),cost:Number(document.getElementById('ingredient-cost').value)};ingredients.push(x);save(KEYS.ingredients,ingredients);e.target.reset();renderMaxAdmin();logAction('Thêm nguyên liệu',x.name);toast('Đã lưu nguyên liệu')});
+function adjustIngredient(id){const x=ingredients.find(z=>z.id===id);if(!x)return;const v=prompt('Nhập số lượng thay đổi (số dương để nhập, số âm để xuất):', '0');if(v===null)return;const n=Number(v);if(!Number.isFinite(n)||x.qty+n<0)return toast('Số lượng không hợp lệ.');x.qty+=n;save(KEYS.ingredients,ingredients);logAction('Điều chỉnh kho',x.name+' '+n);renderMaxAdmin()}
+function deleteIngredient(id){if(!confirm('Xóa nguyên liệu này?'))return;ingredients=ingredients.filter(x=>x.id!==id);save(KEYS.ingredients,ingredients);renderMaxAdmin();logAction('Xóa nguyên liệu',id)}
+document.getElementById('staff-form').addEventListener('submit',e=>{e.preventDefault();const x={name:document.getElementById('staff-name').value.trim(),user:document.getElementById('staff-user').value.trim(),pass:document.getElementById('staff-pass').value,role:document.getElementById('staff-role').value};if(staff.some(y=>y.user===x.user)||x.user===ADMIN_USERNAME)return toast('Tên đăng nhập đã tồn tại.');staff.push(x);save(KEYS.staff,staff);e.target.reset();renderMaxAdmin();logAction('Tạo tài khoản',x.user);toast('Đã tạo tài khoản nhân viên')});
+function removeStaff(user){if(!confirm('Xóa tài khoản '+user+'?'))return;staff=staff.filter(x=>x.user!==user);save(KEYS.staff,staff);renderMaxAdmin();logAction('Xóa tài khoản',user)}
+function saveBankConfig(){bank={code:document.getElementById('bank-code').value.trim().toUpperCase(),account:document.getElementById('bank-account').value.trim(),owner:document.getElementById('bank-owner').value.trim()};localStorage.setItem(KEYS.bank,JSON.stringify(bank));renderBankPreview();updateCustomerQR();logAction('Cập nhật tài khoản QR',bank.code+' '+bank.account);toast('Đã lưu thông tin QR')}
+function qrUrl(amount=0,description='THANH TOAN NHANGAN'){if(!bank.code||!bank.account)return '';return `https://img.vietqr.io/image/${encodeURIComponent(bank.code)}-${encodeURIComponent(bank.account)}-compact2.png?amount=${Math.max(0,Math.round(amount))}&addInfo=${encodeURIComponent(description)}&accountName=${encodeURIComponent(bank.owner||'')}`}
+function renderBankPreview(){const el=document.getElementById('bank-preview');if(!el)return;const u=qrUrl(10000,'NHANGAN TEST');el.innerHTML=u?`<img class="qr-preview" src="${u}" alt="QR chuyển khoản"><div class="mini">QR minh họa 10.000đ — kiểm tra thông tin trước khi sử dụng.</div>`:'<p class="mini">Chưa cấu hình ngân hàng.</p>'}
+function updateCustomerQR(){const el=document.getElementById('customer-qr');if(!el)return;const amount=Number(document.getElementById('total')?.textContent.replace(/[^0-9]/g,''))||0,u=qrUrl(amount,'NHANGAN '+Date.now().toString().slice(-6));el.innerHTML=u?`<img class="qr-preview" src="${u}" alt="QR thanh toán"><div class="mini">Quét mã và nhập đúng số tiền. Đơn chỉ được xác nhận sau khi quán kiểm tra giao dịch.</div>`:'Quán chưa cấu hình tài khoản nhận chuyển khoản.'}
+function exportOrders(){const rows=[['Mã đơn','Ngày','Khách hàng','Điện thoại','Hình thức','Địa chỉ','Món','Tạm tính','Giảm giá','Phí ship','Tổng','Trạng thái','Thanh toán'],...orders.map(o=>[o.id,o.createdAt,o.name,o.phone,o.fulfillment,o.address,(o.items||[]).map(i=>i.name+' x'+i.qty).join('; '),o.subtotal,o.discount,o.shippingFee||0,o.total,o.status,o.paymentMethod||''])];const csv='\ufeff'+rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');downloadFile('nha-ngan-don-hang.csv',csv,'text/csv;charset=utf-8');logAction('Xuất báo cáo','CSV đơn hàng')}
+function exportBackup(){const data={dishes,orders,reviews,coupons,ingredients,staff,members,expenses,logs};downloadFile('nha-ngan-sao-luu.json',JSON.stringify(data,null,2),'application/json');logAction('Sao lưu dữ liệu','JSON')}
+function downloadFile(name,data,type){const a=document.createElement('a'),u=URL.createObjectURL(new Blob([data],{type}));a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+function printInvoice(id){const o=orders.find(x=>x.id===id);if(!o)return;const el=document.getElementById('print-area');el.hidden=false;el.innerHTML=`<h2>TIỆM NƯỚNG NHÀ NGÂN</h2><p>137 QL57, Mỏ Cày, Vĩnh Long · 0346 100 087</p><hr><b>HÓA ĐƠN ${esc(o.id)}</b><p>${new Date(o.createdAt).toLocaleString('vi-VN')}</p><p>Khách: ${esc(o.name)} · ${esc(o.phone)}</p><p>${esc(o.fulfillment)}: ${esc(o.address||'Tại quán')}</p><hr>${(o.items||[]).map(i=>`<p>${esc(i.name)} × ${i.qty} <span style="float:right">${money(i.price*i.qty)}</span></p>`).join('')}<hr><p>Tạm tính: ${money(o.subtotal)}</p><p>Giảm giá: -${money(o.discount)}</p><p>Phí giao: ${money(o.shippingFee||0)}</p><h3>Tổng: ${money(o.total)}</h3><p>Thanh toán: ${esc(o.paymentMethod||'Tiền mặt')} · ${esc(o.paymentStatus||'Chưa thanh toán')}</p><center>Cảm ơn quý khách!</center>`;window.print();setTimeout(()=>{el.hidden=true},500)}
+document.getElementById('payment-method')?.addEventListener('change',updateCustomerQR);
+document.getElementById('fulfillment')?.addEventListener('change',()=>{});
 
-        <div class="filter-container">
-            <button class="filter-btn active" onclick="filterMenu('all', event)">Tất Cả</button>
-            <button class="filter-btn" onclick="filterMenu('xien-que', event)">Xiên Que</button>
-            <button class="filter-btn" onclick="filterMenu('mon-nuong', event)">Món Nướng</button>
-            <button class="filter-btn" onclick="filterMenu('do-uong', event)">Đồ Uống</button>
-        </div>
+// Xóa cấu hình đồng bộ cũ nếu từng được lưu trên trình duyệt.
+localStorage.removeItem('nha_ngan_max_sync');
+// Khởi tạo dữ liệu mặc định và giao diện.
 
-        <div class="menu-grid" id="menu-grid">
-            <!-- Dữ liệu sẽ được load thêm ở đây -->
-        </div>
+// ===== V10 GALAXY INFINITY MODULES =====
+function v10ToggleChat(){const el=document.getElementById('v10-chat');el.hidden=!el.hidden;if(!el.hidden)document.getElementById('v10-chat-input').focus();}
+function v10AskFood(){
+ const input=document.getElementById('v10-chat-input'),q=input.value.trim();if(!q)return;
+ const body=document.getElementById('v10-chat-body');body.insertAdjacentHTML('beforeend','<div class="v10-bubble me">'+esc(q)+'</div>');
+ const lower=q.toLowerCase(),available=dishes.filter(d=>d.available);let picks=available;
+ if(/cay|sa tế|sate|spicy/.test(lower))picks=available.filter(d=>/sa tế|cay|nướng/i.test(d.name+' '+d.desc));
+ else if(/nướng|bbq|thịt|bò|mực/.test(lower))picks=available.filter(d=>/nướng|bò|mực|thịt/i.test(d.name+' '+d.desc));
+ else if(/nước|uống|giải khát/.test(lower))picks=available.filter(d=>/nước|uống/i.test(d.name+' '+d.category));
+ if(!picks.length)picks=available.slice().sort((a,b)=>a.price-b.price).slice(0,3);
+ const chosen=picks.slice(0,3),answer=chosen.length?'Mình gợi ý: '+chosen.map(d=>d.name+' ('+money(d.price)+')').join(' • ')+'. Bạn có thể thêm món vào giỏ để xem tổng tiền nhé!':'Hiện chưa có món phù hợp hoặc món đang tạm hết.';
+ body.insertAdjacentHTML('beforeend','<div class="v10-bubble">'+esc(answer)+'</div>');body.scrollTop=body.scrollHeight;input.value='';
+}
+function v10RenderKDS(){
+ const pending=orders.filter(o=>o.status==='Chờ xác nhận'),cooking=orders.filter(o=>o.status==='Đang chuẩn bị');
+ const card=o=>`<div class="v10-kds-card"><h4>${esc(o.id)} · ${esc(o.name)}</h4><div class="v10-kds-items">${(o.items||[]).map(i=>esc(i.name)+' × '+Number(i.qty||0)).join('<br>')}<br><b>${esc(o.note||'Không ghi chú')}</b><br>${new Date(o.createdAt).toLocaleTimeString('vi-VN')} · ${money(o.total)}</div><div style="display:flex;gap:7px;flex-wrap:wrap;margin-top:10px">${o.status==='Chờ xác nhận'?`<button class="btn btn-primary btn-small" onclick="updateOrder('${esc(o.id)}','Đang chuẩn bị')">Nhận làm</button>`:''}<button class="btn btn-ghost btn-small" onclick="updateOrder('${esc(o.id)}','Hoàn tất')">Hoàn tất</button></div></div>`;
+ document.getElementById('v10-kds-pending').innerHTML=pending.map(card).join('')||'<p class="mini">Không có đơn mới.</p>';
+ document.getElementById('v10-kds-cooking').innerHTML=cooking.map(card).join('')||'<p class="mini">Chưa có đơn đang chế biến.</p>';
+}
+function v10DrawChart(){
+ const canvas=document.getElementById('v10-revenue-chart');if(!canvas)return;const ctx=canvas.getContext('2d'),w=canvas.width,h=canvas.height;ctx.clearRect(0,0,w,h);
+ const days=[];for(let i=6;i>=0;i--){const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()-i);const end=new Date(d);end.setDate(end.getDate()+1);days.push({label:d.toLocaleDateString('vi-VN',{day:'2-digit',month:'2-digit'}),value:orders.filter(o=>o.status==='Hoàn tất'&&new Date(o.createdAt)>=d&&new Date(o.createdAt)<end).reduce((s,o)=>s+Number(o.total||0),0)});}
+ const max=Math.max(1,...days.map(x=>x.value)),left=72,bottom=h-35,top=22,plotW=w-left-20,plotH=bottom-top;ctx.strokeStyle='#343451';ctx.fillStyle='#aeb4d6';ctx.font='13px sans-serif';
+ for(let i=0;i<=4;i++){const y=top+plotH*i/4;ctx.beginPath();ctx.moveTo(left,y);ctx.lineTo(w-15,y);ctx.stroke();ctx.fillText(Math.round(max*(4-i)/4).toLocaleString('vi-VN'),5,y+4);}
+ const step=plotW/7,bw=step*.48;days.forEach((d,i)=>{const bh=d.value/max*(plotH*.88),x=left+i*step+(step-bw)/2,y=bottom-bh,grad=ctx.createLinearGradient(0,y,0,bottom);grad.addColorStop(0,'#22d3ee');grad.addColorStop(1,'#8b5cf6');ctx.fillStyle=grad;ctx.fillRect(x,y,bw,bh);ctx.fillStyle='#c9c9e7';ctx.fillText(d.label,x-5,bottom+22);});
+}
+function v10RenderAnalytics(){
+ const completed=orders.filter(o=>o.status==='Hoàn tất'),revenue=completed.reduce((s,o)=>s+Number(o.total||0),0),today=new Date();today.setHours(0,0,0,0);
+ const todayRevenue=completed.filter(o=>new Date(o.createdAt)>=today).reduce((s,o)=>s+Number(o.total||0),0);
+ document.getElementById('v10-today-revenue').textContent=money(todayRevenue);document.getElementById('v10-aov').textContent=money(completed.length?revenue/completed.length:0);
+ document.getElementById('v10-completion').textContent=(orders.length?Math.round(completed.length/orders.length*100):0)+'%';
+ const best={};completed.forEach(o=>(o.items||[]).forEach(i=>best[i.name]=(best[i.name]||0)+Number(i.qty||0)));const top=Object.entries(best).sort((a,b)=>b[1]-a[1])[0];
+ document.getElementById('v10-top-dish').textContent=top?top[0]+' ('+top[1]+')':'—';
+ const insights=[];if(!orders.length)insights.push('Chưa có đơn hàng để phân tích. Hãy bắt đầu ghi nhận đơn để xem xu hướng.');
+ else{insights.push('Đã ghi nhận '+orders.length+' đơn; '+completed.length+' đơn hoàn tất, doanh thu ghi nhận '+money(revenue)+'.');
+ if(orders.some(o=>o.status==='Chờ xác nhận'))insights.push('Có '+orders.filter(o=>o.status==='Chờ xác nhận').length+' đơn chờ xác nhận — nên kiểm tra sớm.');
+ if(top)insights.push('Món được gọi nhiều nhất: '+top[0]+' ('+top[1]+' phần). Có thể ưu tiên nguyên liệu cho món này.');
+ if(completed.length&&revenue/completed.length<50000)insights.push('Giá trị đơn trung bình dưới 50.000đ; có thể thử combo xiên que + nước uống.');}
+ document.getElementById('v10-ai-insights').innerHTML=insights.map(x=>'• '+esc(x)).join('<br>');v10DrawChart();
+}
+function v10RenderVIP(){
+ const spendByPhone={};orders.filter(o=>o.status==='Hoàn tất').forEach(o=>{const p=o.phone||'';spendByPhone[p]=(spendByPhone[p]||0)+Number(o.total||0)});
+ const vip=members.filter(m=>(spendByPhone[m.phone]||0)>=500000||(m.points||0)>=500);
+ document.getElementById('v10-vip-count').textContent=vip.length;document.getElementById('v10-vip-spend').textContent=money(vip.reduce((s,m)=>s+(spendByPhone[m.phone]||0),0));
+ document.getElementById('v10-vip-points').textContent=vip.reduce((s,m)=>s+Number(m.points||0),0);document.getElementById('v10-vip-care').textContent=members.filter(m=>m.note).length;
+ document.getElementById('v10-vip-body').innerHTML=members.map(m=>{const spend=spendByPhone[m.phone]||0,rank=spend>=1500000?'Kim cương':spend>=500000||(m.points||0)>=500?'VIP':spend>=200000?'Vàng':'Thành viên';return `<tr><td>${esc(m.name)}</td><td>${esc(m.phone)}</td><td>${m.orders||0}</td><td>${m.points||0}</td><td>${money(spend)}</td><td><span class="role-chip">${rank}</span></td><td>${esc(m.note||'—')}</td></tr>`}).join('')||'<tr><td colspan="7">Chưa có hồ sơ thành viên.</td></tr>';
+}
+document.getElementById('v10-vip-form').addEventListener('submit',e=>{e.preventDefault();const phone=document.getElementById('v10-vip-phone').value.trim(),note=document.getElementById('v10-vip-note').value.trim();let m=members.find(x=>x.phone===phone);
+ if(!m){const o=orders.find(x=>x.phone===phone);if(!o)return toast('Chưa tìm thấy khách có số điện thoại này trong đơn hàng.');m={name:o.name,phone,points:0,orders:0};members.push(m);}
+ m.note=note;save(KEYS.members,members);logAction('Cập nhật hồ sơ VIP',phone);e.target.reset();v10RenderVIP();toast('Đã lưu hồ sơ khách hàng.');});
 
-        <div class="info-section">
-            <h2 class="section-title" style="margin-bottom: 15px; font-size: 18px;">THÔNG TIN LIÊN HỆ & ĐỊA CHỈ</h2>
-            <div class="info-grid">
-                <div class="info-item">
-                    <i class="fa-solid fa-location-dot"></i>
-                    <div>
-                        <h3>Địa Chỉ Quán</h3>
-                        <p>137 QL57, Mỏ Cày, Vĩnh Long</p>
-                        <a href="https://maps.app.goo.gl/pDRNMtoNzw2yarpw6" target="_blank" class="btn-map">
-                            <i class="fa-solid fa-map-location-dot"></i> Mở Google Maps
-                        </a>
-                    </div>
-                </div>
-                <div class="info-item">
-                    <i class="fa-solid fa-phone-volume"></i>
-                    <div>
-                        <h3>Số Điện Thoại / Zalo</h3>
-                        <p><a href="tel:0346100087" style="color: inherit; text-decoration: none;">0346100087</a></p>
-                    </div>
-                </div>
-                <div class="info-item">
-                    <i class="fa-solid fa-clock"></i>
-                    <div>
-                        <h3>Giờ Mở Cửa</h3>
-                        <p>15:00 - 23:00 (Hàng ngày)</p>
-                    </div>
-                </div>
-            </div>
+function v10ShowOrderQR(id){
+ const o=orders.find(x=>x.id===id);if(!o)return toast('Không tìm thấy đơn hàng.');
+ const url=qrUrl(Number(o.total)||0,o.paymentRef||o.id),box=document.getElementById('v10-order-qr-content');
+ box.innerHTML=url?`<p><b>${esc(o.id)}</b> · ${esc(o.name)}</p><img class="qr-preview" src="${url}" alt="QR thanh toán ${esc(o.id)}"><p><b>${money(o.total)}</b></p><p class="mini">Nội dung chuyển khoản: ${esc(o.paymentRef||o.id)}</p><p class="notice">Quán cần đối chiếu giao dịch thực tế; QR không tự xác nhận tiền đã vào tài khoản.</p>`:'<p>Vui lòng cấu hình ngân hàng và số tài khoản trong mục Thanh toán QR.</p>';
+ document.getElementById('v10-order-qr-modal').classList.add('open');
+}
 
-            <div class="btn-group">
-                <a href="https://zalo.me/0346100087" target="_blank" class="btn btn-zalo">
-                    <i class="fa-solid fa-comment-dots"></i> Nhắn Zalo Đặt Món
-                </a>
-                <a href="tel:0346100087" class="btn btn-phone">
-                    <i class="fa-solid fa-phone"></i> Gọi Ngay: 0346100087
-                </a>
-            </div>
-        </div>
-    </div>
+function v10LockAdmin(){if(!adminLogged)return;logAction('Khóa phiên quản trị','Khóa thủ công');adminLogged=false;document.getElementById('admin-area').hidden=true;document.getElementById('admin-logged').hidden=true;document.getElementById('admin-auth').hidden=false;toast('Đã khóa khu vực quản trị trên trang này. Đăng nhập lại để tiếp tục.');}
+function v10RenderAll(){v10RenderKDS();v10RenderAnalytics();v10RenderVIP();}
 
-    <div class="footer">
-        <p>&copy; 2026 Tiệm Nướng Nhà Ngân. © Bản Quyền Thuộc Về Hoàng Ngân.</p>
-    </div>
 
-    <script>
-        // --- 1. DateTime & Status ---
-        function updateAll() {
-            const now = new Date();
-            
-            // Update Calendar
-            const day = String(now.getDate()).padStart(2, '0');
-            const month = String(now.getMonth() + 1).padStart(2, '0');
-            const year = now.getFullYear();
-            document.getElementById('current-date').textContent = `${day}/${month}/${year}`;
-            
-            // Update Clock
-            const hours = String(now.getHours()).padStart(2, '0');
-            const minutes = String(now.getMinutes()).padStart(2, '0');
-            const seconds = String(now.getSeconds()).padStart(2, '0');
-            document.getElementById('current-time').textContent = `${hours}:${minutes}:${seconds}`;
+// V10 FIX: bảo đảm 60 món mẫu được nạp vào menu ngay cả khi trình duyệt đã có LocalStorage cũ.
+function v10EnsureSampleMenu(){
+ try{
+  if(!Array.isArray(dishes))dishes=[];
+  const ids=new Set(dishes.map(d=>String(d.id)));
+  let added=0;
+  v10SampleDishes.forEach(sample=>{
+   if(!ids.has(String(sample.id))){
+    dishes.push({...sample,available:sample.available!==false});
+    ids.add(String(sample.id));added++;
+   }
+  });
+  // Chuẩn hóa tên nhóm cũ nếu dữ liệu được nhập từ phiên bản khác.
+  dishes=dishes.map(d=>{
+   let c=String(d.category||'').toLowerCase().trim();
+   if(['xiên que','xien que','xien-que'].includes(c))c='xien-que';
+   else if(['món nướng','mon nuong','mon-nuong'].includes(c))c='mon-nuong';
+   else if(['đồ uống','do uong','do-uong'].includes(c))c='do-uong';
+   return {...d,category:c};
+  });
+  save(KEYS.dishes,dishes);
+  const counts={
+   all:dishes.length,
+   'xien-que':dishes.filter(d=>d.category==='xien-que').length,
+   'mon-nuong':dishes.filter(d=>d.category==='mon-nuong').length,
+   'do-uong':dishes.filter(d=>d.category==='do-uong').length
+  };
+  document.querySelectorAll('.filter[data-cat]').forEach(btn=>{
+   const cat=btn.getAttribute('data-cat');
+   const label=btn.getAttribute('data-base-label')||btn.textContent.trim().replace(/\s*\(\d+\)\s*$/,'');
+   btn.setAttribute('data-base-label',label);
+   btn.innerHTML=label+' <small style="opacity:.8">('+Number(counts[cat]||0)+')</small>';
+  });
+  return {added,counts};
+ }catch(err){console.error('V10 sample menu repair:',err);return null;}
+}
 
-            // Update Status (15:00 - 23:00)
-            const h = now.getHours();
-            const statusEl = document.getElementById('shop-status');
-            if (h >= 15 && h < 23) {
-                statusEl.innerHTML = '<span style="color: #2ed573;">● Đang mở cửa</span>';
-            } else {
-                statusEl.innerHTML = '<span style="color: #ff4757;">● Đã đóng cửa</span>';
-            }
-        }
-        setInterval(updateAll, 1000);
-        updateAll();
+if(!localStorage.getItem(KEYS.dishes))save(KEYS.dishes,defaultDishes);
+if(!localStorage.getItem(KEYS.coupons))save(KEYS.coupons,coupons);
+v10EnsureSampleMenu();renderMenu();renderCart();renderReviews();updateClock();setInterval(updateClock,1000);updateSoundButton();watchNewOrders();initGalaxy();
 
-        // --- 2. Filter Function ---
-        function filterMenu(category, event) {
-            const cards = document.querySelectorAll('.card');
-            const buttons = document.querySelectorAll('.filter-btn');
-
-            buttons.forEach(btn => btn.classList.remove('active'));
-            if(event) event.target.classList.add('active');
-
-            cards.forEach(card => {
-                if (category === 'all' || card.getAttribute('data-category') === category) {
-                    card.style.display = 'block';
-                } else {
-                    card.style.display = 'none';
-                }
-            });
-        }
-
-        // --- 3. LocalStorage Logic ---
-        const STORAGE_KEY = 'nha_ngan_custom_menu';
-
-        function loadCustomDishes() {
-            const savedDishes = JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
-            const menuGrid = document.getElementById('menu-grid');
-            
-            // Món mặc định mẫu
-            const defaultDishes = [
-                { name: "Xiên Que Thập Cẩm", category: "xien-que", price: "10.000đ/xiên", img: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80", desc: "Đa dạng viên chiên, bò viên, xúc xích nướng than hồng." },
-                { name: "Bò Cuộn Nấm Kim Châm", category: "xien-que", price: "15.000đ/xiên", img: "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=500&q=80", desc: "Thịt bò tươi mềm ngọt cuộn chặt nấm giòn rụm nướng sate." },
-                { name: "Mực Nướng Sa Tế", category: "mon-nuong", price: "110.000đ", img: "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=500&q=80", desc: "Mực tươi giòn sần sật tẩm ướp sa tế cay cay hấp dẫn." }
-            ];
-
-            const allDishes = [...defaultDishes, ...savedDishes];
-            menuGrid.innerHTML = ''; // Clear
-
-            allDishes.forEach((dish, index) => {
-                const isCustom = index >= defaultDishes.length;
-                const card = document.createElement('div');
-                card.className = 'card';
-                card.setAttribute('data-category', dish.category);
-                
-                card.innerHTML = `
-                    ${isCustom ? `<button class="delete-btn" onclick="deleteCustomDish(${index - defaultDishes.length})" title="Xóa món"><i class="fa-solid fa-trash"></i></button>` : ''}
-                    <img src="${dish.img || 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=500&q=80'}" alt="${dish.name}">
-                    <div class="card-body">
-                        <div class="card-title">${dish.name}</div>
-                        <div class="card-desc">${dish.desc}</div>
-                        <div class="card-footer">
-                            <span class="card-price">${dish.price}</span>
-                            <span class="badge">${isCustom ? 'Mới đăng' : 'Bán chạy'}</span>
-                        </div>
-                    </div>
-                `;
-                menuGrid.appendChild(card);
-            });
-        }
-
-        function handleAddNewDish(event) {
-            event.preventDefault();
-            const name = document.getElementById('dish-name').value;
-            const category = document.getElementById('dish-category').value;
-            const price = document.getElementById('dish-price').value;
-            const img = document.getElementById('dish-img').value;
-            const desc = document.getElementById('dish-desc').value;
-
-            const newDish = { name, category, price, img, desc };
-            let savedDishes = JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
-            savedDishes.push(newDish);
-            localStorage.setItem(STORAGE_KEY, JSON.stringify(savedDishes));
-
-            alert('Đăng món mới thành công!');
-            location.reload(); 
-        }
-
-        function deleteCustomDish(index) {
-            if (confirm('Bạn có chắc chắn muốn xóa món này không?')) {
-                let savedDishes = JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
-                savedDishes.splice(index, 1);
-                localStorage.setItem(STORAGE_KEY, JSON.stringify(savedDishes));
-                location.reload();
-            }
-        }
-
-        window.addEventListener('DOMContentLoaded', loadCustomDishes);
-    </script>
-</body>
-</html>
+try{v10RenderAll();}catch(e){console.warn('V10 init:',e);}
+</script>
+</body></html>
